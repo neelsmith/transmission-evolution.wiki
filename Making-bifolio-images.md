@@ -5,33 +5,10 @@ Tutorial guide: link TBA
 
 ## Pairings we need for book 23
 
-- checklist for [Upsilon 1.1](../Bifolio-checklist-for-Upsilon-1.1)
-
-| Verso (on left) | Facing recto (on right) | Taken by |
-| ----- | ----- | ----- |
-| urn:cite2:hmt:e3img.2017a:E3_293v | urn:cite2:hmt:e3img.2017a:E3_294r |  |
-| urn:cite2:hmt:e3img.2017a:E3_294v | urn:cite2:hmt:e3img.2017a:E3_295r |  |
-| urn:cite2:hmt:e3img.2017a:E3_295v | urn:cite2:hmt:e3img.2017a:E3_297r |  |
-| urn:cite2:hmt:e3img.2017a:E3_297v | urn:cite2:hmt:e3img.2017a:E3_298r |  |
-| urn:cite2:hmt:e3img.2017a:E3_298v | urn:cite2:hmt:e3img.2017a:E3_299r |  |
-| urn:cite2:hmt:e3img.2017a:E3_299v | urn:cite2:hmt:e3img.2017a:E3_300r |  |
-| urn:cite2:hmt:e3img.2017a:E3_300v | urn:cite2:hmt:e3img.2017a:E3_301r |  |
-| urn:cite2:hmt:e3img.2017a:E3_301v | urn:cite2:hmt:e3img.2017a:E3_302r |  |
-| urn:cite2:hmt:e3img.2017a:E3_302v | urn:cite2:hmt:e3img.2017a:E3_303r |  |
-| urn:cite2:hmt:e3img.2017a:E3_303v | urn:cite2:hmt:e3img.2017a:E3_304r |  |
-| urn:cite2:hmt:e3img.2017a:E3_304v | urn:cite2:hmt:e3img.2017a:E3_305r |  |
-| urn:cite2:hmt:e3img.2017a:E3_305v | urn:cite2:hmt:e3img.2017a:E3_306r |  |
-| urn:cite2:hmt:e3img.2017a:E3_306v | urn:cite2:hmt:e3img.2017a:E3_307r |  |
-| urn:cite2:hmt:e3img.2017a:E3_307v | urn:cite2:hmt:e3img.2017a:E3_308r |  |
-| urn:cite2:hmt:e3img.2017a:E3_308v | urn:cite2:hmt:e3img.2017a:E3_309r |  |
-| urn:cite2:hmt:e3img.2017a:E3_309v | urn:cite2:hmt:e3img.2017a:E3_310r_re |  |
-| urn:cite2:hmt:e3img.2017a:E3_310v | urn:cite2:hmt:e3img.2017a:E3_311r |  |
-| urn:cite2:hmt:e3img.2017a:E3_311v | urn:cite2:hmt:e3img.2017a:E3_312r |  |
-| urn:cite2:hmt:e3img.2017a:E3_312v | urn:cite2:hmt:e3img.2017a:E3_313r |  |
-| urn:cite2:hmt:e3img.2017a:E3_313v | urn:cite2:hmt:e3img.2017a:E3_314r |  |
+- checklist for [Upsilon 1.1](./Bifolio-checklist-for-Upsilon-1.1)
+- checklist for [Venetus B](Bifolio-checklist-for-Venetus-B)
 
 
-### Venetus B
 
 | Verso (on left) | Facing recto (on right) | Taken by |
 | --- | --- | --- |
