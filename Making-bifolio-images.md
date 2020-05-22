@@ -5,6 +5,8 @@ Tutorial guide: link TBA
 
 ## Pairings we need for book 23
 
+- checklist for Upsilon 1.1
+
 ### Upsilon 1.1
 
 
