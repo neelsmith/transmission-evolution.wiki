@@ -5,12 +5,7 @@ Tutorial guide: link TBA
 
 ## Pairings we need for book 23
 
-- checklist for Upsilon 1.1
-
-### Upsilon 1.1
-
-
-
+- checklist for [Upsilon 1.1](../Bifolio-checklist-for-Upsilon-1.1)
 
 | Verso (on left) | Facing recto (on right) | Taken by |
 | ----- | ----- | ----- |
