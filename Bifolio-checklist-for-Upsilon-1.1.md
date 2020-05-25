@@ -1,7 +1,7 @@
 
 | Verso (on left) | Facing recto (on right) | Taken by |
 | ----- | ----- | ----- |
-| urn:cite2:hmt:e3img.2017a:E3_293v | urn:cite2:hmt:e3img.2017a:E3_294r |  |
+| urn:cite2:hmt:e3img.2017a:E3_293v | urn:cite2:hmt:e3img.2017a:E3_294r | NS |
 | urn:cite2:hmt:e3img.2017a:E3_294v | urn:cite2:hmt:e3img.2017a:E3_295r |  |
 | urn:cite2:hmt:e3img.2017a:E3_295v | urn:cite2:hmt:e3img.2017a:E3_297r |  |
 | urn:cite2:hmt:e3img.2017a:E3_297v | urn:cite2:hmt:e3img.2017a:E3_298r |  |
