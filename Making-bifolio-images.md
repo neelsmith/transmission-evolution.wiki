@@ -1,7 +1,7 @@
 
 Source files: [https://beta.hpcc.uh.edu/hmt/2020bifwork/](https://beta.hpcc.uh.edu/hmt/2020bifwork/)
 
-Tutorial guide: link TBA
+Tutorial guide: [MID guide](https://hcmid.github.io/tech/gimp-bifolio/)
 
 ## Pairings we need for book 23
 
