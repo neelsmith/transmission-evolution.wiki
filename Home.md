@@ -3,11 +3,11 @@
 
 ### Overview of content and schedule
 
-- Specific [material to develop](./Material-to-develop)
+- [Material we plan to develop](./Material-to-develop)
 
-## Assignments
+## Specific assignments
 
-[Check list with due dates](./Assignments)
+- [Check list with due dates](./Assignments)
 
 
 
