@@ -8,8 +8,7 @@
 ## Specific assignments and work record
 
 - Upcoming work: [check list with due dates](./Assignments)
-- Completed work: journal/lab notebook
-
+- Completed work: [journal for plenary meetings](./Journal---plenary-meetings)
 
 ### References
 
