@@ -17,5 +17,5 @@ Oxford series begun by Dindorf:
 ## How to...
 
 
-- How to create bifolio images using GIMP
+- [How to create bifolio images using GIMP](https://hcmid.github.io/tech/gimp-bifolio/)
 - How to read entries in Erbse, *Scholia Vetera*
