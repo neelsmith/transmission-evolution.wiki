@@ -1,7 +1,7 @@
 
 ## Before June 1
 
-- <span style="text-decoration:line-through;">complete [Research Associate Intake form](https://forms.gle/taG1Wx2Bd3htRNpy5)</span>
+- <span style="text-decoration: line-through;">complete [Research Associate Intake form](https://forms.gle/taG1Wx2Bd3htRNpy5)</span>
 - review Academic Integrity policy
 - complete a research contract 
 
