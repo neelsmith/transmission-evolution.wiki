@@ -8,7 +8,7 @@
 
 The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/), beginning of *Iliad* 23:
 
-- in the Venetus A (**A** in Erbse)
+- in the Venetus A (**A** in Erbse): [folio 292 verso](https://www.homermultitext.org/facsimiles/venetus-a-2020/pages/urn_cite2_hmt_msA-v1_292v.html)
 - in the Venetus B (**B** in Erbse)
 - in Laurentian 32.3 (**C** in Erbse): [folio 380 verso](https://browsable-mss.netlify.app/mss/citelaur/laur32pages/v1/380v/)
 - in Escorial, Υ 1.1 (**E3** in Erbse)
