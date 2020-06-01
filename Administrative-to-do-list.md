@@ -8,12 +8,12 @@
 
 ## Late June
 
-- mid-summer conversation
+- [ ] mid-summer conversation
 
 
 ## Late July 
 
-- 2-3 page final reflection
+- [ ] 2-3 page final reflection
 
 ## Ongoing book keeping
 
