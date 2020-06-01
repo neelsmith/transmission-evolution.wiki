@@ -5,10 +5,10 @@
 
 - [Material we plan to develop](./Material-to-develop)
 
-## Specific assignments
+## Specific assignments and work record
 
-- [Check list with due dates](./Assignments)
-
+- Upcoming work: [check list with due dates](./Assignments)
+- Completed work: journal/lab notebook
 
 
 ### References
