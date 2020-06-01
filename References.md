@@ -4,6 +4,9 @@
 - manuscript pages
 - bifolio images we create
 
+## Browsable images of manuscripts
+
+- the [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/)
 
 ## Previous publications
 
