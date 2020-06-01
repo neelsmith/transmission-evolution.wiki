@@ -2,7 +2,7 @@
 ## Before June 1
 
 - [x] complete [Research Associate Intake form](https://forms.gle/taG1Wx2Bd3htRNpy5)
-- [ ] review Academic Integrity policy
+- [x] review Academic Integrity policy
 - [x] complete a research contract
 
 
