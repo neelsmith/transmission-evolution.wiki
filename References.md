@@ -10,10 +10,10 @@ The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss
 
 - in the Venetus A (**A** in Erbse)
 - in the Venetus B (**B** in Erbse)
-- in Laurentian 32.3 (**C** in Erbse)
+- in Laurentian 32.3 (**C** in Erbse): [folio 380 verso](https://browsable-mss.netlify.app/mss/citelaur/laur32pages/v1/380v/)
 - in Escorial, Υ 1.1 (**E3** in Erbse)
-- in Escorial, Ω 1.12 (**E4** in Erbse)
-- in Burney 86 (**T** in Erbse): : [folio 250 recto](https://browsable-mss.netlify.app/mss/citebl/burney86pages/v1/250r/)
+- in Escorial, Ω 1.12 (**E4** in Erbse): 
+- in Burney 86 (**T** in Erbse): [folio 250 recto](https://browsable-mss.netlify.app/mss/citebl/burney86pages/v1/250r/)
 
 ## Previous publications
 
