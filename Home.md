@@ -8,7 +8,10 @@
 ## Specific assignments and work record
 
 - Upcoming work: [check list with due dates](./Assignments)
-- Completed work: [journal for plenary meetings](./Journal---plenary-meetings)
+- Completed work: 
+    - [journal for plenary meetings](./Journal---plenary-meetings)
+    - journal for editing team 1 (Upsilon 1.1 and Venetus B)
+    - journal for editing team 2 (Burney 86 and Venetus A)
 
 ### References
 
