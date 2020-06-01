@@ -18,4 +18,5 @@ Oxford series begun by Dindorf:
 
 
 - [How to create bifolio images using GIMP](https://hcmid.github.io/tech/gimp-bifolio/)
+- Erbse [scholia to *Iliad* 23](https://neelsmith.github.io/transmission-evolution/iliad23-scholia-wh/iliad23.html)
 - [How to read entries in Erbse, *Scholia Vetera*](http://127.0.0.1:4000/editors/erbse-key/)
