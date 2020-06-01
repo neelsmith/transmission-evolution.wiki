@@ -18,4 +18,4 @@ Oxford series begun by Dindorf:
 
 
 - [How to create bifolio images using GIMP](https://hcmid.github.io/tech/gimp-bifolio/)
-- How to read entries in Erbse, *Scholia Vetera*
+- [How to read entries in Erbse, *Scholia Vetera*](http://127.0.0.1:4000/editors/erbse-key/)
