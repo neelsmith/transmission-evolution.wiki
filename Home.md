@@ -5,6 +5,11 @@
 
 - Specific [material to develop](./Material-to-develop)
 
+## Assignments
+
+[Check list with due dates](./Assignments)
+
+
 
 ### References
 
