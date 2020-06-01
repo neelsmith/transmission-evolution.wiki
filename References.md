@@ -7,9 +7,11 @@
 
 ## Previous publications
 
-- Dindorf publication of Venetus A
-- Dindorf publication of Venetus B
-- Maas publication of Burney 86
+Oxford series begun by Dindorf:
+
+- Dindorf publication of Venetus A: [vol 1](http://www.homermultitext.org/pd-pdfs/Dindorf-v1.pdf) and [vol 2](http://www.homermultitext.org/pd-pdfs/Dindorf-v2.pdf)
+- Dindorf publication of Venetus B: [vol 1](http://www.homermultitext.org/pd-pdfs/Dindorf-v3.pdf) (= vol. 3 of series) and [vol 2](http://www.homermultitext.org/pd-pdfs/Dindorf-v4.pdf) (= vol. 4 of series)
+- Maas publication of Burney 86: [vol 1](http://www.homermultitext.org/pd-pdfs/Dindorf-v5.pdf) (= vol. 5 of series) and [vol 2](http://www.homermultitext.org/pd-pdfs/Dindorf-v6.pdf) (= vol. 6 of series)
 
 
 ## How to...
