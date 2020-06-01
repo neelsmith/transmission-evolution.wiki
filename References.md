@@ -6,7 +6,14 @@
 
 ## Browsable images of manuscripts
 
-- the [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/)
+The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/), beginning of *Iliad* 23:
+
+- in the Venetus A (**A** in Erbse)
+- in the Venetus B (**B** in Erbse)
+- in Laurentian 32.3 (**C** in Erbse)
+- in Escorial, Υ 1.1 (**E3** in Erbse)
+- in Escorial, Ω 1.12 (**E4** in Erbse)
+- in Burney 86 (**T** in Erbse): : [folio 250 recto](https://browsable-mss.netlify.app/mss/citebl/burney86pages/v1/250r/)
 
 ## Previous publications
 
