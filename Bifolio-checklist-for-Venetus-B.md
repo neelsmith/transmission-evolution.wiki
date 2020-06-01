@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | urn:cite2:hmt:vbimg.2017a:VB302VN_0402 | urn:cite2:hmt:vbimg.2017a:VB303RN_0747 | NS |
 | urn:cite2:hmt:vbimg.2017a:VB303VN_0403 | urn:cite2:hmt:vbimg.2017a:VB304RN_0748 |  |
-| urn:cite2:hmt:vbimg.2017a:VB304VN_0404 | urn:cite2:hmt:vbimg.2017a:VB305RN_0749 |  |
+| urn:cite2:hmt:vbimg.2017a:VB304VN_0404 | urn:cite2:hmt:vbimg.2017a:VB305RN_0749 | ND |
 | urn:cite2:hmt:vbimg.2017a:VB305VN_0405 | urn:cite2:hmt:vbimg.2017a:VB306RN_0750 |  |
 | urn:cite2:hmt:vbimg.2017a:VB306VN_0406 | urn:cite2:hmt:vbimg.2017a:VB307RN_0751 |  |
 | urn:cite2:hmt:vbimg.2017a:VB307VN_0407 | urn:cite2:hmt:vbimg.2017a:VB308RN_0752 |  |
