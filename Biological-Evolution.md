@@ -4,7 +4,8 @@
 ### PhylML: [PhyML](https://github.com/stephaneguindon/phyml)
 
 ## Examples and Practice
-### [Caminalcule exercise](https://github.com/neelsmith/transmission-evolution/blob/master/Caminalculedata.doc)
+### [Caminalcule exercise](https://github.com/neelsmith/transmission-evolution/blob/master/Phylogenyexercise.doc)
+[Data sheet](https://github.com/neelsmith/transmission-evolution/blob/master/Caminalculedata.doc)
 ### sea shell exercise [Shells](https://media.hhmi.org/biointeractive/click/shells_online/index.html)
 
 ## Data sets
