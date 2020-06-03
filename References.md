@@ -17,6 +17,16 @@
 
 ### Texts
 
+Venetus A:
+
+- *Iliad* `urn:cts:greekLit:tlg0012.tlg001.msA:`
+- main scholia:
+- intermarginal scholia:
+- interior scholia:
+- exterior scholia:
+- interlinear scholia: 
+
+
 ## Browsable images of manuscripts
 
 The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/), beginning of *Iliad* 23:
