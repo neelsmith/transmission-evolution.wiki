@@ -11,7 +11,7 @@
 ### Citable images
 
 - of the Venetus A `urn:cite2:hmt:vaimg.2017a:`
-- of the Venetus B
+- of the Venetus B `urn:cite2:hmt:vbbifolio.v1:`
 - of Upsilon 1.1 `urn:cite2:hmt:e3bifolio.v1:`
 - of Burney 86
 
