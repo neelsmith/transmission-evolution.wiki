@@ -8,9 +8,10 @@
 - Upsilon 1.1 `urn:cite2:hmt:e3pages.v1:`
 - Burney 86 `urn:cite2:citebl:burney86pages.v1:`
 
+### Citable images
 
-- bifolio images we create
-- texts we edit
+
+### Texts
 
 ## Browsable images of manuscripts
 
