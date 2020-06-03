@@ -20,9 +20,9 @@
 Venetus A:
 
 - *Iliad* `urn:cts:greekLit:tlg0012.tlg001.msA:`
-- main scholia:
-- intermarginal scholia:
-- interior scholia:
-- exterior scholia:
-- interlinear scholia: 
+- main scholia: `urn:cts:greekLit:tlg5026.msA.hmt:`
+- intermarginal scholia: `urn:cts:greekLit:tlg5026.msAim.hmt:`
+- interior scholia: `urn:cts:greekLit:tlg5026.msAint.hmt:`
+- exterior scholia: `urn:cts:greekLit:tlg5026.msAext.hmt:`
+- interlinear scholia:  `urn:cts:greekLit:tlg5026.msAil.hmt:`
 
