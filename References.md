@@ -10,6 +10,10 @@
 
 ### Citable images
 
+- of the Venetus A `urn:cite2:hmt:vaimg.2017a:`
+- of the Venetus B
+- of Upsilon 1.1
+- of Burney 86
 
 ### Texts
 
