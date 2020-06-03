@@ -13,7 +13,7 @@
 - of the Venetus A `urn:cite2:hmt:vaimg.2017a:`
 - of the Venetus B `urn:cite2:hmt:vbbifolio.v1:`
 - of Upsilon 1.1 `urn:cite2:hmt:e3bifolio.v1:`
-- of Burney 86
+- of Burney 86 `urn:cite2:citebl:burney86imgs.v1:`
 
 ### Texts
 
