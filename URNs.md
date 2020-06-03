@@ -26,3 +26,21 @@ Venetus A:
 - exterior scholia: `urn:cts:greekLit:tlg5026.msAext.hmt:`
 - interlinear scholia:  `urn:cts:greekLit:tlg5026.msAil.hmt:`
 
+
+Venetus B:
+
+- *Iliad*
+- scholia
+
+Upsilon 1.1:
+
+
+- *Iliad*
+- scholia
+
+Burney 86:
+
+
+- *Iliad*
+- scholia
+
