@@ -1,8 +1,16 @@
 
 ## URNs for our material
 
-- manuscript pages
+### Manuscript pages
+
+- Venetus A `urn:cite2:hmt:msA.v1:`
+- Venetus B `urn:cite2:hmt:msB.v1:`
+- Upsilon 1.1 `urn:cite2:hmt:e3pages.v1:`
+- Burney 86 `urn:cite2:citebl:burney86pages.v1:`
+
+
 - bifolio images we create
+- texts we edit
 
 ## Browsable images of manuscripts
 
