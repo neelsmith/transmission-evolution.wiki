@@ -13,3 +13,5 @@ Alright, maybe these are the quire numbers??
 Well if they aren't the quire numbers, they're definitely something. (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f193r@0.3613,0.05732,0.1775,0.09378)
 
 Help. (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f194r@0.3299,0.03983,0.1409,0.09162)
+
+(http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195r@0.3572,0.04274,0.1340,0.09026)
