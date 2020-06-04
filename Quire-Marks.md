@@ -5,8 +5,14 @@ Quire Marks for the Burney 86
 | 2 | 9r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f009r@0.8577,0.9273,0.03049,0.02241 |
 | 4 | 25r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f025r@0.8233,0.9104,0.03132,0.02450 |
 | |  |  |
-|  | 192r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f192r@0.3596,0.06003,0.1142,0.08818 |
-|  | 196r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f196r@0.2895,0.03295,0.1931,0.1091 |
+| | 191r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f191r@0.3717,0.03595,0.1475,0.09462 |
+| | 192r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f192r@0.3596,0.06003,0.1142,0.08818 |
+| | 193r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f193r@0.3613,0.05732,0.1775,0.09378 |
+| | 194r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f194r@0.3299,0.03983,0.1409,0.09162 |
+| | 195r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195r@0.3572,0.04274,0.1340,0.09026 |
+| | 196r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f196r@0.2895,0.03295,0.1931,0.1091 |
+| | 197r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f197r@0.4009,0.05388,0.1074,0.09702 |
+| |  |  |
 | |  |  |
 | |  |  |
 | |  |  |
