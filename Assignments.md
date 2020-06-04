@@ -2,6 +2,7 @@
 
 - for Friday, June 5:
     - [ ] individuals: all complete stemmatic analysis exercises
+    - [ ] teams: add a brief summary of your week's work on a new wiki page
     - [ ] Luke, Augusta: push tabular compilation of book beginnings to Venetus B and Upsilon 1.1 to this repository
     - [ ] Natalie, Sophia, Anne-Catherine: push tabular compilation of quire marks in Burney 86 to this repository
     - [ ] Profs. Ober and Smith: submit time sheets for all RAs
