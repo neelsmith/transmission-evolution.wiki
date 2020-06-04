@@ -6,5 +6,5 @@ Also, this isn't a quire number either, but it's an interesting marking and I wa
 
 (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f189v@0.7144,0.7013,0.2304,0.1696)
 
-Is this important? Is it a backwards sigma and a nu? Should I know what this is?
+Τον ζ?
 (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f190r@0.1661,0.03375,0.4434,0.1133)
