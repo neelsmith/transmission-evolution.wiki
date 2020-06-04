@@ -35,3 +35,4 @@ Oxford series begun by Dindorf:
 ### How to.. videos
 
 - [using `bash` shell](https://www.youtube.com/watch?v=lSfNQIeb0uo&t=3s)
+- [using `git`](https://www.youtube.com/watch?v=RQXE8E0U9a8)
