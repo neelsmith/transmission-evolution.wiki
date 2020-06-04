@@ -11,3 +11,6 @@ Also, this isn't a quire number either, but it's an interesting marking and I wa
 
 I'm confused. Why does this 8 keep appearing? What does this marking mean?
 (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f191r@0.3717,0.03595,0.1475,0.09462)
+
+Alright, maybe these are the quire numbers??
+(http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f192r@0.3596,0.06003,0.1142,0.08818)
