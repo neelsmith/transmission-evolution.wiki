@@ -1,6 +1,6 @@
 ## Plenary group meetings
 
-### Thursay, June 4
+### Thursday, June 4
 
 - reviewed making bifolio images
 - reviewed and updated assignments list on this wiki
