@@ -8,7 +8,7 @@ Quire Marks for the Burney 86
 |8 | 191r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f191r@0.3717,0.03595,0.1475,0.09462 |
 |3 | 192r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f192r@0.3596,0.06003,0.1142,0.08818 |
 | 4 | 193r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f193r@0.3613,0.05732,0.1775,0.09378 |
-| | 194r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f194r@0.3299,0.03983,0.1409,0.09162 |
+| 5 | 194r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f194r@0.3299,0.03983,0.1409,0.09162 |
 | 6 | 195r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195r@0.3572,0.04274,0.1340,0.09026 |
 |1 | 196r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f196r@0.2895,0.03295,0.1931,0.1091 |
 | 2 | 197r | urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f197r@0.4009,0.05388,0.1074,0.09702 |
