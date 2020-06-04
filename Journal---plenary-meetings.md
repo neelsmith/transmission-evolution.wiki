@@ -11,7 +11,10 @@
     - XML for text editions (to be discussed on Monday)
     - markdown for prose
 
+Follow up and further links:
 
+- note addition of links on "resources" page including videos to review `bash` and `git` and "How to learn markdown in 60 seconds"
+- for Friday, editorial teams will push delimited-text files with their new data compilations to this repository
 
 ### Wednesay, June 3
 
