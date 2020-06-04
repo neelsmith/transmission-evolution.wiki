@@ -4,3 +4,4 @@ This strange δ(possibly?) appears at least twice in the outer margins.(http://w
 What looks like an 8 keeps appearing around this page.
 (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f191r@0.3717,0.03595,0.1475,0.09462)
 
+αρ? (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f200v@0.03490,0.3300,0.04837,0.03595)
