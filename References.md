@@ -9,9 +9,9 @@ See the lists on [this page](./URNs)
 The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss.netlify.app/mss/projects/hmt/), beginning of *Iliad* 23:
 
 - in the Venetus A (**A** in Erbse): [folio 292 verso](https://www.homermultitext.org/facsimiles/venetus-a-2020/pages/urn_cite2_hmt_msA-v1_292v.html)
-- in the Venetus B (**B** in Erbse): [folio 303 recto](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_293v_294r) 
+- in the Venetus B (**B** in Erbse): folio 303 recto
 - in Laurentian 32.3 (**C** in Erbse): [folio 380 verso](https://browsable-mss.netlify.app/mss/citelaur/laur32pages/v1/380v/)
-- in Escorial, Υ 1.1 (**E3** in Erbse): folio 294 recto (TEMPORARY, [single-page image](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3img.2017a:E3_294r) until bifolio image is made)
+- in Escorial, Υ 1.1 (**E3** in Erbse): [folio 294](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_293v_294r) 
 - in Escorial, Ω 1.12 (**E4** in Erbse):  [folio 194 recto](https://browsable-mss.netlify.app/mss/hmt/e4pages/v1/194r/)
 - in Burney 86 (**T** in Erbse): [folio 250 recto](https://browsable-mss.netlify.app/mss/citebl/burney86pages/v1/250r/)
 
