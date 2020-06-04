@@ -1,5 +1,18 @@
 ## Plenary group meetings
 
+### Thursay, June 4
+
+- reviewed making bifolio images
+- reviewed and updated assignments list on this wiki
+- heard from Luke and Augusta about compilation of book beginnings in the "Twins".  Interestingly parallel lacunae in metrical summaries suggest that the both Venetus B and Upsilon 1.1 are closely following an archetype that had metrical summaries for some but not all books.  Addition of missing summaries in some cases indicate that readers had access to other sources for those summaries, and expected them or wanted to add them where missing.
+- heard from Natalie, Sophia and Anne-Catherine about their discovery of apparent quire marks in Burney 86.  First examples they have found suggest that the MS is regularly organized in quaternions (that is, gathers of four bifolios == 8 folios, each recto and verso, so == 16 pages as numbered in modern books).  The fact that book 23 begins with quire 16 suggests that the original manuscript was actually bound in two codices.
+- reviewed advantages of plain-text formats, and discussed formats we will use:
+    - delimited-text for tabular models (or data matrices)
+    - XML for text editions (to be discussed on Monday)
+    - markdown for prose
+
+
+
 ### Wednesay, June 3
 
 *Notes*: we reviewed some basic ideas of phylogenetics. Analogies between biology and textual reconstruction: both construct trees (or *stemmata*) that model change through time; in both cases, evolution leads mostly to more diversity (of species, of versions of texts).  We construct trees by identifying *features* to compare, and use the principle of parsimony to organize the branchings in the tree to minimize the evolutionary steps required to explain the observed features.  Features can be of different kinds: presence/absence (Boolean), qualitative (large/medium/small), quantitative measures (number of arms).  We will manually construct trees for a couple of small data sets for Friday.  As we begin to edit our Greek texts, we will consider what kinds of information we record could be used to provide features for modelling transmission of the manuscript material.
