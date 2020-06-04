@@ -2,7 +2,7 @@
 
 | Verso (on left) | Facing recto (on right) | Taken by |
 | --- | --- | --- |
-| urn:cite2:hmt:vbimg.2017a:VB302VN_0402 | urn:cite2:hmt:vbimg.2017a:VB303RN_0747 | NS |
+| urn:cite2:hmt:vbimg.2017a:VB302VN_0402 | urn:cite2:hmt:vbimg.2017a:VB303RN_0747 | [NS](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_302v_303r) |
 | urn:cite2:hmt:vbimg.2017a:VB303VN_0403 | urn:cite2:hmt:vbimg.2017a:VB304RN_0748 | ND |
 | urn:cite2:hmt:vbimg.2017a:VB304VN_0404 | urn:cite2:hmt:vbimg.2017a:VB305RN_0749 | ACS |
 | urn:cite2:hmt:vbimg.2017a:VB305VN_0405 | urn:cite2:hmt:vbimg.2017a:VB306RN_0750 |  |
