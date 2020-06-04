@@ -24,9 +24,14 @@ Oxford series begun by Dindorf:
 - Maas publication of Burney 86: [vol 1](http://www.homermultitext.org/pd-pdfs/Dindorf-v5.pdf) (= vol. 5 of series) and [vol 2](http://www.homermultitext.org/pd-pdfs/Dindorf-v6.pdf) (= vol. 6 of series)
 
 
+
 ## How to...
 
 
 - [How to create bifolio images using GIMP](https://hcmid.github.io/tech/gimp-bifolio/)
 - Erbse [scholia to *Iliad* 23](https://neelsmith.github.io/transmission-evolution/iliad23-scholia-wh/iliad23.html)
 - [How to read entries in Erbse, *Scholia Vetera*](http://127.0.0.1:4000/editors/erbse-key/)
+
+### How to.. videos
+
+- [using `bash` shell](https://www.youtube.com/watch?v=lSfNQIeb0uo&t=3s)
