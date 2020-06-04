@@ -1,4 +1,4 @@
-| Bifolio | Claimed by |
+| Bifolio | Taken by |
 | --- | --- |
 | urn:cite2:hmt:vbpages.v1:193v-194r | |
 | urn:cite2:hmt:vbpages.v1:194v-195r | |
