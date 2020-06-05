@@ -1,5 +1,5 @@
 
-
+- for Monday, June 8: read about [Zipf's Law](Zipf's-law)
 - for Friday, June 5:
     - [x] individuals: all complete stemmatic analysis exercises
     - [ ] teams: add a brief summary of your week's work on a new wiki page
