@@ -1,5 +1,32 @@
 ## Plenary group meetings
 
+
+### Friday, June 5
+
+We worked through the assigned phylogenetic analysis exercise.  Some key points:  
+
+- parsimony is one model for evaluating a phylogenetic tree. It may or may not reflect true historical evolution.  There are other possible models.  (We will look at maximum likelihood later.)
+- selection of features to analyze is a crucial phase of the analysis.  Domain expertise should lead to better selection of features.  When we're uncertain about the resulting tree model, increasing data can lead to more confidence in its internal consistency.
+
+We briefly looked at a special kind of feature: DNA sequencing.  We could analyze this at different levels:
+
+- nucleotide base AGCT
+- codon (three nucleotides)
+- gene
+
+These are not independent, so we need to be careful in using analyses of the same material at different levels.
+
+We compared genetic sequences to traditional text critical analysis.  Texts can be analyzed at different levels:
+
+-  character ("letter")
+-  token ("word" in its surface form)
+-  lemmatized token
+-  larger syntactic unit (such as Parry/Lord *formula* in Homeric poetry)
+
+Like gene sequences, textual tokens are ordered.
+
+This afternoon, we will meet in analysis groups, rather than editing groups.
+
 ### Thursday, June 4
 
 - reviewed making bifolio images
