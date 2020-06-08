@@ -1,4 +1,7 @@
 
+- for Thursday, June 11: second submissions of bifolio images
+- for Wednesday, June 10:
+- for Tuesday, June 9:
 - for Monday, June 8: read about [Zipf's Law](Zipf's-law)
 - for Friday, June 5:
     - [x] individuals: all complete stemmatic analysis exercises
