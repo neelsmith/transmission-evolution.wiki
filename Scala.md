@@ -14,15 +14,15 @@ It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exer
 
 ### Review/reference for some fundamental parts of Scala
 
+### Named expressions
+
+- Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fnamed-expressions.ipynb)
+- Use sections 7-11 in Alexander to review
 
 
 These 22 sections are what you most need or have used:
 
-- 7, The Scala REPL
-- 8, Two Types of Variables. **NOTE**: *avoid* using `var` in your Scala code!
-- 9, The Type is Optional
-- 10, A Few Built-in Types
-- 11, Two Notes About Strings
+
 - 12, Command-Line I/O
 - 14, The `if/then/else` Construct
 - 17, `match` Expressions
