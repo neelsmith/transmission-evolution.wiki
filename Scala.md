@@ -23,6 +23,10 @@ Start with these notebooks:
 3. Sets:  
 4. Maps:
 
+### 3. Defining your own methods
+
+
+### 4.  Defining your own classes
 
 These 22 sections are what you most need or have used:
 
