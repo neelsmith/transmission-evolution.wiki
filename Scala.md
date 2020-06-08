@@ -1,11 +1,14 @@
 
 ## Introductory Scala for work in summer, 2020
 
+
+### A useful reference
+
 Download this free book (pdf, etc) or bookmark the online version of :
 
 - [Alvin Alexander, *Scala Book*](https://alvinalexander.com/scala/scala-book-free/)
 
-It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exercises.  If you use it, together with the notebooks linked in the list below, you'll quickly begin to get some useful tasks done in Scala.
+It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exercises.  You can use it for reference or review as you work through the sequence of notebooks linked from the list below.
 
 ### Sequence of topics
 
