@@ -21,3 +21,4 @@
 - [Administrative to-do list](./Administrative-to-do-list)
 - [References and resources](References)
 - [Summary of URNs we're using](./URNs)
+- [Basic scripting in Scala](./Scala)
