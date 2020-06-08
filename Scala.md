@@ -39,8 +39,8 @@ Start with these notebooks:
 ### Decisions and options
 
 
-- 14, The `if/then/else` Construct
-- 17, `match` Expressions
+- section 14 in Alexander, The `if/then/else` Construct
+- section 17 in Alexander, `match` Expressions
 
 
 ###   Defining your own data structures
@@ -67,8 +67,8 @@ See [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/maste
 
 ### Longer scripts
 
-- 18, `try/catch/finally` Expressions
-- 45, Functional Programming
-- 46, Pure Functions
-- 47, No Null Values
-- 51, Functional Error Handling in Scala
+- section 18 in Alexander, `try/catch/finally` Expressions
+- section 45 in Alexander, Functional Programming
+- section 46 in Alexander, Pure Functions
+- section 47 in Alexander, No Null Values
+- section 51 in Alexander, Functional Error Handling in Scala
