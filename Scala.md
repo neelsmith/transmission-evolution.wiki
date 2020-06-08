@@ -24,7 +24,7 @@ Start with these notebooks:
 1. [Overview](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb) (Optional review: section 28 in Alexander) 
 2. [Vectors](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) **Review**: sections 31, 35 in Alexander.
 3. [Sets](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb) **Review**: section 33 in Alexander.
-4. [Maps](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb) **Review**:  section 32 in Alexander
+4. [Maps](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb) **Review**:  sections 32, 36 in Alexander
 
 ### 3. Defining your own methods
 
@@ -41,10 +41,7 @@ These 22 sections are what you most need or have used:
 - 22, A First Look at Scala Methods
 
 
-- 32, The `Map` Class
-- 33, The `Set` Class
-- 35, Common `Sequence` Methods
-- 36, Common `Map` Methods
+
 - 38, Tuples
 - 45, Functional Programming
 - 46, Pure Functions
