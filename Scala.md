@@ -31,6 +31,10 @@ Start with these notebooks:
 ### 3. Using external libraries
 
 - Use [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fexternal-libraries.ipynb)   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fexternal-libraries.ipynb)
+
+
+See more information about [some custom libraries](Some-Scala-libraries)
+
 ### 4. Defining your own methods
 
 - Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Ffunctions.ipynb)  **Review**: section 22 in Alexander.
