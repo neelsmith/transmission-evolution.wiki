@@ -1,7 +1,7 @@
 - for Friday, June 12: work through this Jupyter notebook testing whether the Gettysburg Address illustrates Zipf's Law [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/gettysburg/master?filepath=nbs%2Fzipf.ipynb)  
     - [ ] analysis teams: create a Jupyter notebook analyzing whether gene sequences for 50 species of beetles follow Zipf's Law.  Each team member should push one copy to their individual `summer2020notebooks` repository.  List all team members' names in the first text cell of the notebook.
 - for Thursday, June 11: 
-    - [ ] second submissions of bifolio images
+    - [ ] individuals:  second submissions of bifolio images
 - for Wednesday, June 10: on [our wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), review notebooks 1-4 in section 2, "Collections of Data", and work through notebook 5, "Clustering and counting data with `groupby`"
     - [ ] Prof. Smith: add configuration for `mybinder.org` to all `summer2020notebooks` repositories
 - for Tuesday, June 9: on [our wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), review section 1, "Named expressions", and work through notebooks 1-4 in section 2, "Collections of Data".  
