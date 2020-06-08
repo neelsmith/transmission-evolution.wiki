@@ -55,7 +55,7 @@ Start with these notebooks:
 
 ### Plotting bar charts in Jupyter notebooks
 
-See [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts):   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts)
+See [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts.ipynb):   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts.ipynb))
 
 ### Regular expressions
 
