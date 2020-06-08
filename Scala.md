@@ -39,8 +39,8 @@ These 22 sections are what you most need or have used:
 - 17, `match` Expressions
 - 18, `try/catch/finally` Expressions
 - 22, A First Look at Scala Methods
-- 28, Scala Collections
-- 31, The `Vector` Class
+
+
 - 32, The `Map` Class
 - 33, The `Set` Class
 - 35, Common `Sequence` Methods
