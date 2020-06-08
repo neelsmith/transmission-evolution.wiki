@@ -11,8 +11,7 @@ It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exer
 
 ### 1. Named expressions
 
-- Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fnamed-expressions.ipynb)
-- Use sections 7-11 in Alexander to review
+- Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fnamed-expressions.ipynb). Review:  sections 7-11 in Alexander.
 
 
 ### 2. Collections of data
