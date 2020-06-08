@@ -10,7 +10,7 @@
 - Upcoming work: [check list with due dates](./Assignments)
 - Completed work: 
     - [journal for plenary meetings](./Journal---plenary-meetings)
-    - journal/notebook for editing team 1 (Upsilon 1.1 and Venetus B)
+    - [journal/notebook for editing team 1](Journal-West-Coast-Editing-Group) (Upsilon 1.1 and Venetus B)
     - [journal/notebook for East Coast Team](Journal-East-Coast-Editing-Group) (Burney 86 and Venetus A)
     - journal/notebook for analysis team 1 (Luke, Sophia)
     - journal/notebook for analysis team 2 (Natalie, Augusta, Anne-Catherine)
