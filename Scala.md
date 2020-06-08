@@ -27,7 +27,11 @@ Start with these notebooks:
 4. [Maps](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb) **Review**:  sections 32, 36 in Alexander
 5. [Clustering and counting data in collections with the `groupBy` method](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb) (Not covered in Alexander.)
 
-### 3. Defining your own methods
+
+### 3. Using external libraries
+
+- Use [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fexternal-libraries.ipynb)   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fexternal-libraries.ipynb)
+### 4. Defining your own methods
 
 - Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Ffunctions.ipynb)  **Review**: section 22 in Alexander.
 
