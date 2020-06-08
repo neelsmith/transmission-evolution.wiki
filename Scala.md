@@ -1,9 +1,4 @@
 
-- in the Scala REPL
-- in Atom with the Hydrogen plugin
-- in a Jupyter notebook
-
-
 ## Introductory Scala for work in summer, 2020
 
 Download this free book (pdf, etc) or bookmark the online version of :
@@ -12,9 +7,9 @@ Download this free book (pdf, etc) or bookmark the online version of :
 
 It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exercises.  If you use it, together with the notebooks linked in the list below, you'll quickly begin to get some useful tasks done in Scala.
 
-### Review/reference for some fundamental parts of Scala
+### Sequence of topics
 
-### Named expressions
+### 1. Named expressions
 
 - Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fnamed-expressions.ipynb)
 - Use sections 7-11 in Alexander to review
