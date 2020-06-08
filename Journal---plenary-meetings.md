@@ -1,6 +1,29 @@
 ## Plenary group meetings
 
 
+
+### Monday, June 8
+
+In discussing Zipf's Law, we noted the following points:
+
+- in relation to language, Zipf's Law is a corpus-linguistic rule.  We should *not* equate any particular corpus with a *language*.
+- when we study historical language like Latin and classical Greek, we are studying what Chomskian linguistics refers to as *performance*.  We cannot study what Chomsky calls *linguistic competence*, which is the judgment of a native speaker. 
+- all historical language study is therefore a corpus-linguistic study.  Notions like "Greek" and "Latin" are only meaningful in relation to particular corpora (even if the corpus happens to be "all the Greek known to exist")
+- different corpora composed in the same language will have different word frequencies.  If they are large enough, they will obey Zipf's Law, but the specific frequencies of specific terms will vary from corpus to corpus.
+- (Optionally, feel free to "attend" Prof. Smith's talk on this topic at this summer's virtual CANE conference.)
+
+
+How large does a corpus need to be to show Zipf's distribution?  We looked at the frequency of words in Bancroft's text of the Gettysburg Address (only 272 words).  It approximates a flattened Zipfian pattern, but the most frequent terms only partially overlap the most frequent terms in large corpora of English.  We discussed what the terms suggest about 
+
+- syntax/style:  *that* is the most frequent term.  Lincoln's syntax in the Gettysburg is far more frequently subordinated than an average text in English.
+- content: *we* is the third most frequent term.  Lincoln emphasizes the community of actors in the nominative case.
+
+We then introduced the series of Jupyter notebooks that we will use this week to become familiar with basic scripting.
+
+
+
+---
+
 ### Friday, June 5
 
 We worked through the assigned phylogenetic analysis exercise.  Some key points:  
