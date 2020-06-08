@@ -25,9 +25,11 @@ Start with these notebooks:
 2. [Vectors](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) **Review**: sections 31, 35 in Alexander.
 3. [Sets](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb) **Review**: section 33 in Alexander.
 4. [Maps](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fmaps.ipynb) **Review**:  sections 32, 36 in Alexander
-5. [Clustering and counting data in collections with the `groupBy` method](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb)
+5. [Clustering and counting data in collections with the `groupBy` method](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fgroupby.ipynb) (Not covered in Alexander.)
 
 ### 3. Defining your own methods
+
+- Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Ffunctions.ipynb)  **Review**: section 22 in Alexander.
 
 
 ### 4.  Defining your own classes
@@ -39,7 +41,7 @@ These 22 sections are what you most need or have used:
 - 14, The `if/then/else` Construct
 - 17, `match` Expressions
 - 18, `try/catch/finally` Expressions
-- 22, A First Look at Scala Methods
+
 
 
 
