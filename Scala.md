@@ -32,22 +32,31 @@ Start with these notebooks:
 - Start with this notebook: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Ffunctions.ipynb)  **Review**: section 22 in Alexander.
 
 
-### 4.  Defining your own classes
+### Decisions and options
+
+
+- 14, The `if/then/else` Construct
+- 17, `match` Expressions
+
+
+###   Defining your own data structures
+
+- 38, Tuples
+- 49, Case Classes
+
+
 
 These 22 sections are what you most need or have used:
 
 
 - 12, Command-Line I/O
-- 14, The `if/then/else` Construct
-- 17, `match` Expressions
 - 18, `try/catch/finally` Expressions
 
 
 
 
-- 38, Tuples
+
 - 45, Functional Programming
 - 46, Pure Functions
 - 47, No Null Values
-- 49, Case Classes
 - 51, Functional Error Handling in Scala
