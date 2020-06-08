@@ -23,7 +23,7 @@ Start with these notebooks:
 
 1. [Overview](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb) (Optional review: section 28 in Alexander) 
 2. [Vectors](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) Review: sections 31, 35 in Alexander.
-3. Sets:  
+3. [Sets](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb) Review:
 4. Maps:
 
 ### 3. Defining your own methods
