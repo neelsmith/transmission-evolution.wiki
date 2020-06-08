@@ -1,7 +1,7 @@
 
 - for Thursday, June 11: second submissions of bifolio images
-- for Wednesday, June 10:
-- for Tuesday, June 9:
+- for Wednesday, June 10: on [our wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), review notebooks 1-4 in section 2, "Collections of Data", and work through notebook 5, "Clustering and counting data with `groupby`"
+- for Tuesday, June 9: on [our wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), review section 1, "Named expressions", and work through notebooks 1-4 in section 2, "Collections of Data"
 - for Monday, June 8: read about [Zipf's Law](Zipf's-law)
 - for Friday, June 5:
     - [x] individuals: all complete stemmatic analysis exercises
