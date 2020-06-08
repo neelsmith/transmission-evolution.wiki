@@ -7,6 +7,9 @@
 - for Tuesday, June 9: on [our wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), review section 1, "Named expressions", and work through notebooks 1-4 in section 2, "Collections of Data".  
     - [ ] individuals: create a new personal repository on github named "summer2020notebooks", and give Prof. Smith write permission to that repository.
 - for Monday, June 8: read about [Zipf's Law](Zipf's-law)
+
+---
+
 - for Friday, June 5:
     - [x] individuals: all complete stemmatic analysis exercises
     - [x] teams: add a brief summary of your week's work on a new wiki page
