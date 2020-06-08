@@ -29,18 +29,18 @@ Venetus A:
 
 Venetus B:
 
-- *Iliad*
-- scholia
+- *Iliad* `urn:cts:greekLit:tlg0012.tlg001.msB:`
+- scholia `urn:cts:greekLit:tlg5026.msB.hmt:`
 
 Upsilon 1.1:
 
 
-- *Iliad*
-- scholia
+- *Iliad* `urn:cts:greekLit:tlg0012.tlg001.e3:`
+- scholia `urn:cts:greekLit:tlg5026.e3.hmt:`
 
 Burney 86:
 
 
-- *Iliad*
-- scholia
+- *Iliad*  `urn:cts:greekLit:tlg0012.tlg001.burney86:`
+- scholia `urn:cts:greekLit:tlg5026.burney86.hmt:`
 
