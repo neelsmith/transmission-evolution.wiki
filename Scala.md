@@ -15,6 +15,16 @@ It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exer
 - Use sections 7-11 in Alexander to review
 
 
+### 2. Collections of data
+
+Start with these notebooks:
+
+1. Overview: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb) (Optional review: section 28 in Alexander) 
+2. Vectors:  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) Review: section 31 in Alexander
+3. Sets:  
+4. Maps:
+
+
 These 22 sections are what you most need or have used:
 
 
