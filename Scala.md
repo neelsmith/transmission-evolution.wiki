@@ -41,21 +41,29 @@ Start with these notebooks:
 
 ###   Defining your own data structures
 
-- 38, Tuples
-- 49, Case Classes
+- section 38 in Alexander, Tuples
+- section 49 in Alexander, Case Classes
 
 
+### Recursive methods
 
-These 22 sections are what you most need or have used:
+- TBA
 
+### Getting data in and out of your scripts 
 
-- 12, Command-Line I/O
+- section 12 in Alexander, Command-Line I/O
+
+### Plotting bar charts in Jupyter notebooks
+
+See [this notebook](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts):   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fplotting-bar-charts)
+
+### Regular expressions
+
+- TBA
+
+### Longer scripts
+
 - 18, `try/catch/finally` Expressions
-
-
-
-
-
 - 45, Functional Programming
 - 46, Pure Functions
 - 47, No Null Values
