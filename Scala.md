@@ -22,8 +22,8 @@ It is organized in roughly 50 short sections (most 2-3 pages) with hands-on exer
 Start with these notebooks:
 
 1. [Overview](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb) (Optional review: section 28 in Alexander) 
-2. [Vectors](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) Review: sections 31, 35 in Alexander.
-3. [Sets](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb) Review:
+2. [Vectors](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fvectors) **Review**: sections 31, 35 in Alexander.
+3. [Sets](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb):  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=nbs%2Fsets.ipynb) **Review**: section 33 in Alexander.
 4. Maps:
 
 ### 3. Defining your own methods
