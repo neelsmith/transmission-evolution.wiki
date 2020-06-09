@@ -15,6 +15,9 @@ The [six oldest manuscripts of the *Iliad* with *scholia*](https://browsable-mss
 - in Escorial, Ω 1.12 (**E4** in Erbse):  [folio 194 recto](https://browsable-mss.netlify.app/mss/hmt/e4pages/v1/194r/)
 - in Burney 86 (**T** in Erbse): [folio 250 recto](https://browsable-mss.netlify.app/mss/citebl/burney86pages/v1/250r/)
 
+
+Summary of Aristarchan critical signs in Harley 5693 (British Library), [folio 2 recto](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:harley5693imgs.v1:f002r)
+
 ## Previous publications
 
 Oxford series begun by Dindorf:
