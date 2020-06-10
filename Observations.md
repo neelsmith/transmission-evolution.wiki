@@ -1,3 +1,12 @@
+INTERLINEAR SCHOLIA:
+250r: Interlinear 1 - urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.2328,0.3611,0.1682,0.01866
+Interlinear 2 - urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.3416,0.3728,0.3110,0.04997
+
+
+
+
+
+*****
 This strange δ(possibly?) appears at least twice in the outer margins.(http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f186v@0.02150,0.4472,0.08998,0.06027) (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195v@0.1104,0.7094,0.05078,0.03947)
 
 
