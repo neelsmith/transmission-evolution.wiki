@@ -7,7 +7,7 @@
 | urn:cite2:hmt:e3img.2017a:E3_297v | urn:cite2:hmt:e3img.2017a:E3_298r | [LG](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_297v_298r) |
 | urn:cite2:hmt:e3img.2017a:E3_298v | urn:cite2:hmt:e3img.2017a:E3_299r | ACS |
 | urn:cite2:hmt:e3img.2017a:E3_299v | urn:cite2:hmt:e3img.2017a:E3_300r | SS |
-| urn:cite2:hmt:e3img.2017a:E3_300v | urn:cite2:hmt:e3img.2017a:E3_301r |  |
+| urn:cite2:hmt:e3img.2017a:E3_300v | urn:cite2:hmt:e3img.2017a:E3_301r | ACS |
 | urn:cite2:hmt:e3img.2017a:E3_301v | urn:cite2:hmt:e3img.2017a:E3_302r |  |
 | urn:cite2:hmt:e3img.2017a:E3_302v | urn:cite2:hmt:e3img.2017a:E3_303r |  |
 | urn:cite2:hmt:e3img.2017a:E3_303v | urn:cite2:hmt:e3img.2017a:E3_304r |  |
