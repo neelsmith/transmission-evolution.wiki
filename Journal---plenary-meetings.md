@@ -20,11 +20,12 @@ Briefly reviewed management of repositories with git.
 
 Today's plenary session introduced Jupyter notebooks running a Scala kernel.  Using our [wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), we reviewed section 1, "Named expressions", and worked through notebooks 1-4 in section 2, "Collections of Data".
 
-We focused on the use of `filter` and `map` methods to query and transform (respectively) a collection of data of any type.  We loaded data from the compilation of metrical summaries in the Venetus B and Upsilon 1.1 manuscripts that Luke and Augusta compiled, and generated summaries to show
+We focused on the use of `filter` and `map` methods to query and transform (respectively) a collection of data of any type.  We loaded data from the compilation of metrical summaries in the Venetus B and Upsilon 1.1 manuscripts that Luke and Augusta compiled, and generated summaries to show that the archetype lacked summaries of several books, and later readers added different solutions in the two manuscripts.
 
-[](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:harley5693imgs.v1:f002r)
 
-We were saddened to learn that Prof. Ober does not know why the beetle species `Hephaestion` shares a name with the Alexandrian scholar and author of a lipogrammatic *Odyssey*.
+We looked at the [summary of Aristarchus' critical signs](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:harley5693imgs.v1:f002r) in Harley 5693, and again used Jupyter notebooks to draw in a large Homer Multitext project data set counting thousands of occurences of critical signs in the Venetus A.
+
+We were saddened to learn that Prof. Ober does not know why the beetle species `Hephaestion` shares a name with the Alexandrian grammarian and author of a lipogrammatic *Odyssey*, a chapter of  whose work "On critical signs" is preserved in two manuscripts.
 
 
 ### Monday, June 8
