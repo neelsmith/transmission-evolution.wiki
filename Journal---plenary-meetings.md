@@ -24,17 +24,14 @@ We systematically surveyed the syntax and semantics of the subset of TEI XML mar
 
 
 
+The main TEI elements allowed at each level are the following.
 
-
-## Transcription level
+**Transcription level**
 
 - `unclear`
 - `gap`
 
-----
-
-
-## Tokenization level
+**Tokenization level**
 
 
 - `w`
@@ -45,12 +42,7 @@ We systematically surveyed the syntax and semantics of the subset of TEI XML mar
 - `orig/reg` choice: alternate reading offered (multiform)
 - `sic/corr` choice: scribal correction
 
-
-
-
----
-
-## Editorial disambiguation level
+**Editorial disambiguation level**
 
 Named entities with `@n` attribute with URN value:
 
@@ -59,16 +51,12 @@ Named entities with `@n` attribute with URN value:
 - `rs` with `@type` attribute
 
 
-
----
-
-
-## Discourse
+**Discourse level**
 
 
 - `q` alone:  
     - quotation, work not extant
-		- quoted example of language. Test: you would not  translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example
+    - quoted example of language. Test: you would not  translate this when reading the text, e.g. explaining the declension of a noun by using another common Greek word as an example
 - `cit` containing `q` and `ref`: quotation of extant work
 - `title` with either CTS URN (extant work) or CITE2URN
 - `rs` with `type="waw"` quoted expression not parseable as  a Greek word, e.g. "the letter σ"
