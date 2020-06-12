@@ -7,8 +7,11 @@ Reviewed computing histograms. Split into small teams to analyze frequencies of 
 
 ### Thursday, June 11
 
+Systematically reviewed syntax and semantics of all TEI XML markup allowed in the Homer Multitext project.
 
+### Wednesday, June 10
 
+### Tuesday, June 9
 
 ### Monday, June 8
 
