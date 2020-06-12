@@ -11,7 +11,21 @@ Systematically reviewed syntax and semantics of all TEI XML markup allowed in th
 
 ### Wednesday, June 10
 
+Groupby
+
+
 ### Tuesday, June 9
+
+Briefly reviewed management of repositories with git.
+
+Today's plenary session introduced Jupyter notebooks running a Scala kernel.  Using our [wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), we reviewed section 1, "Named expressions", and worked through notebooks 1-4 in section 2, "Collections of Data".
+
+We focused on the use of `filter` and `map` methods to query and transform (respectively) a collection of data of any type.  We loaded data from the compilation of metrical summaries in the Venetus B and Upsilon 1.1 manuscripts that Luke and Augusta compiled, and generated summaries to show
+
+[](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:harley5693imgs.v1:f002r)
+
+We were saddened to learn that Prof. Ober does not know why the beetle species `Hephaestion` shares a name with the Alexandrian scholar and author of a lipogrammatic *Odyssey*.
+
 
 ### Monday, June 8
 
