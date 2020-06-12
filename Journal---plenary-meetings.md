@@ -11,8 +11,9 @@ Systematically reviewed syntax and semantics of all TEI XML markup allowed in th
 
 ### Wednesday, June 10
 
-Groupby
+From our [wiki page for Scala](https://github.com/neelsmith/transmission-evolution/wiki/Scala), we worked through notebook 5, "Clustering and counting data with `groupby`." We took a complete diplomatic text of the *Iliad* and the text of nearly 10,000 *scholia* from the Venetus A and created histograms for each.  Although each corpus is not trivially small (more than 100K words in the *scholia*) and the word distribution of each corpus follows Zipf's Law, they show significant difference in the top vocabulary items: taking the top 20% suggested by the Pareto distribution's 80/20 rule we get notably different vocabulary lists.
 
+This underscores points we discussed earlier in the week: every unique corpus has, to a greater or lesser degree, its own unique language, and strikingly so in the case of the Homeric poems originating a unique oral language.
 
 ### Tuesday, June 9
 
