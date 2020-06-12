@@ -8,3 +8,4 @@ Week 2: 6/8 - 6/12
 
 * We created urns for the first two pages of text and scholia
 * We edited the text and scholia of the first page
+* We attempted to translate some scholia on the first page
