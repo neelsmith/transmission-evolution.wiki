@@ -3,7 +3,19 @@
 
 ### Friday, June 12
 
-Reviewed computing histograms. Split into small teams to analyze frequencies of nucleotides in Prof. Ober's data for nearly 3,000 species of beetles.
+We looked at two useful Scala methods, the String class' `split` method and the Vector class' `mkString` method.  We noted that, like the String class' `replaceFirst` and `replaceAll` methods, the String parameter to `split` is actually a regular expression!  As a group, we each used the "counting nucleotides" notebook from [this repository on mybinder](https://mybinder.org/v2/gh/neelsmith/summer2020nbs/master) to load a matrix of character data for nearly 3,000 species of beetles.  We merged the rows into a single massive String with `mkString`, and then split the String into a long Vector of individual characters with `split`.
+
+At that point, editing teams went into breakout rooms to answer two questions:
+
+- what is the most frequent character?
+- are the data Zipfian?
+
+Both teams not only completed the assignment successfully, but went further.  When we regrouped in plenary session, we discussed what missing data mean, how to analyze the data while omitting missing values, and how to visualize the results with bar graphs.
+
+Prof. Ober compared this data set from mitochondrial DNA with data from nuclear DNA, which show a much more even distribution.
+
+We briefly introduced what is meant by a "Null hypothesis," and the idea of statistical measurements to assess the likelihood that an observed distribution is due to chance.
+
 
 ### Thursday, June 11
 
