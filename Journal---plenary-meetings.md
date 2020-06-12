@@ -1,6 +1,14 @@
 ## Plenary group meetings
 
 
+### Friday, June 12
+
+Reviewed computing histograms. Split into small teams to analyze frequencies of nucleotides in Prof. Ober's data for nearly 3,000 species of beetles.
+
+### Thursday, June 11
+
+
+
 
 ### Monday, June 8
 
