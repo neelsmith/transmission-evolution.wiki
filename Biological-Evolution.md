@@ -9,5 +9,5 @@
 ### sea shell exercise [Shells](https://media.hhmi.org/biointeractive/click/shells_online/index.html)
 
 ## Data sets
-
+[Beetle DNA data matrix](https://github.com/neelsmith/transmission-evolution/blob/master/data/CaveTrechineCOI.nex)
 ## Resources
