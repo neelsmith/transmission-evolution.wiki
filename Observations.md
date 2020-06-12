@@ -2,7 +2,9 @@ INTERLINEAR SCHOLIA:
 250r: Interlinear 1 - urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.2328,0.3611,0.1682,0.01866
 Interlinear 2 - urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.3416,0.3728,0.3110,0.04997
 
+Is this a letter or a number? urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6485,0.4711,0.07038,0.01947
 
+Is this ι actually an ω? urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6485,0.4711,0.07038,0.01947
 
 
 
