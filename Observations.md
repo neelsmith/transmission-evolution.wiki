@@ -6,7 +6,7 @@ Is this a letter or a number? urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250
 
 Is this ι actually an ω? urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6485,0.4711,0.07038,0.01947
 
-
+Double slash thing: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.7290,0.5681,0.02951,0.02287
 
 *****
 This strange δ(possibly?) appears at least twice in the outer margins.(http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f186v@0.02150,0.4472,0.08998,0.06027) (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195v@0.1104,0.7094,0.05078,0.03947)
