@@ -22,3 +22,4 @@
 - [References and resources](References)
 - [Summary of URNs we're using](./URNs)
 - [Basic scripting in Scala](./Scala)
+- [Some Jupyter notebooks](./Some-Jupyter-notebooks)
