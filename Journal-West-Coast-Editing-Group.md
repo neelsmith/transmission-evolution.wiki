@@ -7,4 +7,4 @@ Week 1: 6/1-6/5
 Week 2: 8/8-6/12
 * Learned about Zipf's Law and how it might relate to the content of our manuscripts 
 * Began editing the Iliad text and scholia of the Twins manuscripts (completed page 1 in both and the DSE for the text and scholia of the second page)
-* Familiarized with Jupyter Notebooks and how their functions can be used to analyze our data 
+* Familiarized ourselves with Jupyter Notebooks and how their functions can be used to analyze our data 
