@@ -1,0 +1,3 @@
+Sophia's Approach:
+
+Luke's Approach: I will look at the tagged names of mythological figures and editors to compile a "social network" and examine what names connect with one another. This will allow us to see what characters appear in conjunction throughout the text and scholia and which editors reference them. I will also pay close attention to scholia marked with "ιστ" in the beginning parts of the Venetus A and possibly other manuscripts, as these contain backstories for various characters. My data will come from the complete edition of the Venetus A along with Book 23 from all four manuscripts. If time permits, I would also like to compare the mythological world of the scholia with the works of Apollodorus and Hyginus. 
