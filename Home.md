@@ -23,3 +23,4 @@
 - [Summary of URNs we're using](./URNs)
 - [Basic scripting in Scala](./Scala)
 - [Some Jupyter notebooks](./Some-Jupyter-notebooks)
+- [Validating your editing work](./Validating)
