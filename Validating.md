@@ -10,18 +10,23 @@ Organize your workspace like this:
 
 ## Starting the Docker container
 
-First make sure Docker is running.
+First make sure Docker is running. Then `cd` into your `hmt` folder (which in turn contains your editing repository), and start the container:
 
-From either a bash shell (Mac OS X) or from the Docker QuickStart Terminal (Windows), `cd` into your `hmt` folder (which in turn contains your editing repository), and run:
+- in Mac OS: 
 
     docker run -ti --rm -v $(pwd):/work neelsmith/hmteditor:1.0.0
+
+- in Windows 10:
+
+    winpty docker run -ti --rm -v $(pwd):/work neelsmith/hmteditor:1.0.0
+
 
 This will start the Docker container and put you in a bash shell in the Docker environment.
 
 
 ## Running the validation script
 
-- In your Docker container's bash shell, `cd` into your editing repository.
+- The directory named `work` in your Docker container is shared with the directory where you started the container.  If you started the container in `hmt`, its contents appear in Docker as `work`.  To `cd` into your editing repository, first `cd work`, the `cd` into your editing repository.
 - Run `sbt console`
 - In the `sbt console`, run `:load scripts/mom2020.sc`.  (Notice the leading colon!)
 - Use the `validate` method to write validation reports. 
