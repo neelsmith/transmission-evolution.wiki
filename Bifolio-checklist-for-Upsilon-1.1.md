@@ -15,7 +15,7 @@
 | urn:cite2:hmt:e3img.2017a:E3_305v | urn:cite2:hmt:e3img.2017a:E3_306r | ND |
 | urn:cite2:hmt:e3img.2017a:E3_306v | urn:cite2:hmt:e3img.2017a:E3_307r | ND |
 | urn:cite2:hmt:e3img.2017a:E3_307v | urn:cite2:hmt:e3img.2017a:E3_308r | ACS |
-| urn:cite2:hmt:e3img.2017a:E3_308v | urn:cite2:hmt:e3img.2017a:E3_309r |  |
+| urn:cite2:hmt:e3img.2017a:E3_308v | urn:cite2:hmt:e3img.2017a:E3_309r | AH |
 | urn:cite2:hmt:e3img.2017a:E3_309v | urn:cite2:hmt:e3img.2017a:E3_310r_re |  |
 | urn:cite2:hmt:e3img.2017a:E3_310v | urn:cite2:hmt:e3img.2017a:E3_311r |  |
 | urn:cite2:hmt:e3img.2017a:E3_311v | urn:cite2:hmt:e3img.2017a:E3_312r |  |
