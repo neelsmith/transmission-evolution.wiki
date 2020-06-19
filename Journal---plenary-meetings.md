@@ -17,7 +17,18 @@ Genetic data
 
 (possibly in reference to external/non-linear structures)
 
-Discussion of design of Burney 86 manuscript and how to encode.
+Analyzing texts
+
+- characters [~ digital codepoints]
+- (classified tokens)
+- (lemmatized ["stemmed"] tokens)
+- canonically citable units
+- other...
+    - metrical
+    - syntactic
+
+
+Followed by discussion of design of Burney 86 manuscript and how to encode.
 
 Introduction of "Churik's Law"
 
