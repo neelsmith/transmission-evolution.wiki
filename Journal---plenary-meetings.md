@@ -11,10 +11,7 @@ In generalizing about genetic data, we noted that we have looked at a number of 
 - amino acids
 - more...
 
-
-Hierarchical organization of a single sequence of data
-
-(possibly in reference to external/non-linear structures)
+Computationally, developing these features involves clustering a fundamental sequence of data (nucleotide characters) at different hierarching levels (although we have also seen how appeal to external information can introduce non-linear or non-hierarchical structures).
 
 Analyzing texts
 
