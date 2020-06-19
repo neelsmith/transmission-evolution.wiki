@@ -47,13 +47,15 @@ Computing vertical difference in Homeric poetry
 
 ### Wednesday, June 17
 
-
+Working with specialized code libraries.
 
 ### Tuesday, June 16
 
 Homology and analogy in genetic analysis
 
 ### Monday, June 15
+
+Validation and verification.
 
 
 ---
