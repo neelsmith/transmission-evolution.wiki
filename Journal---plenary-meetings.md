@@ -11,14 +11,16 @@ In generalizing about genetic data, we noted that we have looked at a number of 
 - amino acids
 - more...
 
-Computationally, developing these features involves clustering a fundamental sequence of data (nucleotide characters) at different hierarching levels (although we have also seen how appeal to external information can introduce non-linear or non-hierarchical structures).
+Computationally, developing these features involves clustering a fundamental sequence of data (nucleotide characters) at different hierarching levels (although we have also seen how appeal to external information can introduce non-linear or non-hierarchical structures).  But broadly speaking, many of the higher-order features can be directly aligned with underlying nucleotide character sequences.
 
-Analyzing texts
+We discussed analogies with analyzing textual data, and reviewed these classic tiered features in natural language processing  (arenthese 
 
 - characters [~ digital codepoints]
-- (classified tokens)
-- (lemmatized ["stemmed"] tokens)
+- (**classified tokens**)
+- (**lemmatized ["stemmed"] tokens**)
 - canonically citable units
+
+
 - other...
     - metrical
     - syntactic
