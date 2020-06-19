@@ -37,12 +37,12 @@ RAs brought forward examples from their editing work this week, and we discussed
 
 ### Thursday, June 18
 
-We introduced the concepts of "vertical" and "horizontal" difference in Homeric scholarship, and discussed how they relate to performance traditions as they are reflected in our written texts.
+We introduced the concepts of "vertical" and "horizontal" difference in Homeric scholarship, what is meant by "plus" and "minus" verses in the *Iliad*, and discussed how these observations relate to performance traditions as they are reflected in our written texts.
 
 We collectively worked  through
 [this Jupyter notebook](https://mybinder.org/v2/gh/neelsmith/summer2020nbs/master?filepath=vertical-variation.ipynb) to translate those ideas into a concrete computational assessment of vertical variation between the Venetus A manuscript and the widely used critical edition by T.W. Allen.
 
-
+In the course of this, we learned how to apply some crucial external code libraries for working with URN citation, and for working with citable text corpora.  Before we adjourned we successively computed vertical variation for the 15683 lines of Allen's edition vs. the 15640 lines of the Venetus A manuscript.
 
 ### Wednesday, June 17
 
