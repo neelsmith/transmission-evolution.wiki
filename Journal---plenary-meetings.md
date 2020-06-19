@@ -74,6 +74,8 @@ We introduced the Homer Multitext project's distinctive program of validation an
 
 *Validation* is an automated machine process (e.g., a spell checker that determines if a word occurs in a dictionary).  *Verification* is a computer-assisted human judgment.  It is more reliable than proof reading, which admirably fulfills the definition of madness as repeating the same act and expecting to get different results.
 
+We looked concretely at using Docker to run virtual environments, and did some real-time trouble shooting to get Docker running on everyone's individual machines.  We are using [this Docker container](https://github.com/homermultitext/hmt-editor-container) for validation and verification.
+
 
 ---
 
