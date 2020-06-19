@@ -47,6 +47,8 @@ Computing vertical difference in Homeric poetry
 
 ### Wednesday, June 17
 
+Unicode.
+
 Working with specialized code libraries.
 
 ### Tuesday, June 16
