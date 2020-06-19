@@ -46,7 +46,7 @@ In the course of this, we learned how to apply some crucial external code librar
 
 ### Wednesday, June 17
 
-Unicode.
+We began with a technical examination of the Unicode standard for character encoding.  We noted the limits of ASCII, and the clear principles of the original Unicode project not only to define every character used in every known writing system, but to identify and encode them semantically, rather than by the varying form of glyphs used to represent a character.  We 
 
 Working with specialized code libraries.
 
