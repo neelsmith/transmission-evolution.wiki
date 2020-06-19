@@ -52,11 +52,19 @@ The first problematic decision was the original choice to limit Unicode to 16-bi
 
 The second problem arises from the compromise of "canonical equivalence" in Unicode. Much of the motivation for this design decision was probably in direct conflict with the Unicode goal of avoiding encoding presentational appearance: in writing systems such as ancient Greek, or many modern European languages, Unicode defines a sequence of, say, a letter + an accent as equivalent to a separate, single code point representing the combination of letter + accent.  This is easier for high-quality typesetting, but again complicates our work in processing texts in Unicode.  
 
-Given these constraints, we looked at how you can incorporate external code libraries for specialized functions in Scala.
+Given these constraints, we looked at how you can incorporate external code libraries for specialized functions in Scala.  To summarize some key points:
+
+- *repositories* are sources for automated identification and downloading of packages
+- *packages* are pre-compiled binaries 
+- Scala uses the `import` keyword to make the classes of a particular package available to your code
+
+Repositories have to be configured so your environment can find them.  Jupyter notebooks (using the almond kernel) use a different syntax than `sbt`.  We compared equivalent statements to configure a repository in each.
+
+Packages have to be specified with a particular version, and again Jupyter notebooks and sbt have different syntaxes to express the same idea.
+
+The Scala `import` keyword is generic: when your code recognizes a package reference with `import` it is identical in any environment.
 
 
-
-Working with specialized code libraries.
 
 ### Tuesday, June 16
 
