@@ -51,5 +51,5 @@ We need five pieces of information.
 ```
 #!ctsdata
 urn#reading#image#scholion#text
-<num>α</num>#urn:cite2:hmt:e3bifolio.v1:E3_225v_226r@0.3532,0.1847,0.01439,0.02257#urn:cts:greekLit:tlg5026.e3.hmt:17.E3_225v_1#urn:cts:greekLit:tlg0012.tlg001.e3:17.56@ἄνθει+λευκῷ
+urn:cite2:hmt:e3markers.v1:225v_1#<num>α</num>#urn:cite2:hmt:e3bifolio.v1:E3_225v_226r@0.3532,0.1847,0.01439,0.02257#urn:cts:greekLit:tlg5026.e3.hmt:17.E3_225v_1#urn:cts:greekLit:tlg0012.tlg001.e3:17.56@ἄνθει+λευκῷ
 ```
