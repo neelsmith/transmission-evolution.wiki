@@ -46,7 +46,13 @@ In the course of this, we learned how to apply some crucial external code librar
 
 ### Wednesday, June 17
 
-We began with a technical examination of the Unicode standard for character encoding.  We noted the limits of ASCII, and the clear principles of the original Unicode project not only to define every character used in every known writing system, but to identify and encode them semantically, rather than by the varying form of glyphs used to represent a character.  We 
+We began with a technical examination of the Unicode standard for character encoding.  We noted the limits of ASCII, and the clear principles of the original Unicode project not only to define every character used in every known writing system, but to identify and encode them semantically, rather than by the varying form of glyphs used to represent a character.  We saw how major compromises in the name of practicality have introduced problems for digital text processing that we need to take account of. 
+
+The first problematic decision was the original choice to limit Unicode to 16-bit encodings (and thus to just over 65,000 possible characters).  Within just a few years, this limit had been reached, but not before 16 bits became a hard-code limit in many environments (such as Microsoft's operating systems, and the Java programming language). Today's Unicode standard incorporates more than 100,000 characters (with new emojis being proposed regularly), but to work with the full range of these *code points* in a programming language is always more complex than using the smaller set of the original Unicode or ASCII ranges.
+
+The second problem arises from the compromise of "canonical equivalence" in Unicode.  
+
+
 
 Working with specialized code libraries.
 
