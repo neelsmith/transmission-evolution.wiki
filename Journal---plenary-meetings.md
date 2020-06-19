@@ -43,9 +43,12 @@ Introduction of "Churik's Law"
 
 ### Thursday, June 18
 
-Computing vertical difference in Homeric poetry
+We introduced the concepts of "vertical" and "horizontal" difference in Homeric scholarship, and discussed how they relate to performance traditions as they are reflected in our written texts.
 
-[nb](https://mybinder.org/v2/gh/neelsmith/summer2020nbs/master?filepath=vertical-variation.ipynb)
+We collectively worked  through
+[this Jupyter notebook](https://mybinder.org/v2/gh/neelsmith/summer2020nbs/master?filepath=vertical-variation.ipynb) to translate those ideas into a concrete computational assessment of vertical variation between the Venetus A manuscript and the widely used critical edition by T.W. Allen.
+
+
 
 ### Wednesday, June 17
 
