@@ -37,12 +37,19 @@ urn:cite2:hmt:venAslur.v1:10_1#urn:cts:greekLit:tlg0012.tlg001.msA:10.1@Πανα
 
 We record the placement of markers in the *Iliad* text that link scholia to the text.  In the Venetus B and Upsilon 1.1, these are usually numbers;  in the Burney 86, they are regularly marked with dingbats.
 
-Here is an example of a numeric marker 
+Here is an example of a numeric marker from folio 225 verso of the Upsilon 1.1.
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_225v_226r.tif&RGN=0.3532,0.1847,0.01439,0.02257&wID=200&CVT=JPEG)
 
+We record scholion markers in the `collections-data` directory of your editing repository.
+
+We need five pieces of information.
+
+1. 
+
+
 ```
 #!ctsdata
-reading#image#scholion#text
+urn#reading#image#scholion#text
 <num>α</num>#urn:cite2:hmt:e3bifolio.v1:E3_225v_226r@0.3532,0.1847,0.01439,0.02257#urn:cts:greekLit:tlg5026.e3.hmt:17.E3_225v_1#urn:cts:greekLit:tlg0012.tlg001.e3:17.56@ἄνθει+λευκῷ
 ```
