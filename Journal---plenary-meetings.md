@@ -2,7 +2,24 @@
 
 ### Friday, June 19
 
-Review discussion of data and features.
+Weview discussion of data and features.
+
+
+Genetic data
+
+
+- nucleotide characters
+- codons
+- amino acids
+- more...
+
+> Hierarchical organization of a single sequence of data
+
+(possibly in reference to external/non-linear structures)
+
+Discussion of design of Burney 86 manuscript and how to encode.
+
+Introduction of "Churik's Law"
 
 
 ### Thursday, June 18
