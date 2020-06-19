@@ -60,7 +60,7 @@ urn:cite2:hmt:e3markers.v1:225v_1#<num>α</num>#urn:cite2:hmt:e3bifolio.v1:E3_22
 ```
 
 
-#### URNs for markers
+#### URNs for collections of markers
 
 - Venetus B: `urn:cite2:hmt:vbmarkers.v1:`
 - Upsilon 1.1: `urn:cite2:hmt:e3markers.v1:`
