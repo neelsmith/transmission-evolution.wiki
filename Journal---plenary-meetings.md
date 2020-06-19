@@ -26,20 +26,13 @@ We discussed analogies with analyzing textual data, and reviewed these classic t
 (Emphasized items are ones we will begin to explore in more detail on Monday.)
 
 As with the genetic analyses, each hierachical tier can be aligned with elements of the lower tier: our citable units are logical units guaranteed not to break lexical items ("words").  (We briefly compared the traditioanl use of canonical citation in Classics with other fields such as Biblical studies and law.)
-But we noted that we often want to develop features that do *not* align with citation units, such as syntactic units in the Homeric poems (enjambement).
+But we noted that we often want to develop features that do *not* align with citation units, such as syntactic units in the Homeric poems (enjambement).  We discussed why tokens are a better choice for aligning features within citation units than characters.
+
+We also considered how we might think about features to analyze manuscripts as physical artifacts.  These present more challenging problems.  Physical pages group content in tidy sequences, but may group multiple texts, and relations among the texts (such as *scholia* commenting on *Iliad* passages) may be as important as the content of the texts.  They also include numerous non-textual features, such as the ὑφ‘ ἕν, the dingbat scholion markers and the *paragraphos* mark.
+
+RAs brought forward examples from their editing work this week, and we discussed at length the design of the Burney 86 manuscript, and how we can encode it to support this kind of analysis.  Our discussion included a brief introduce to "Churik's Law".
 
 
-Analyzing manuscripts
-
-- physical pages group content
-- text<span style="color:green">s</span>
-- relations among texts
-- non-textual features
-
-
-Followed by discussion of design of Burney 86 manuscript and how to encode.
-
-Introduction of "Churik's Law"
 
 
 ### Thursday, June 18
