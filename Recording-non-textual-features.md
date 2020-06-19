@@ -45,7 +45,12 @@ We record scholion markers in the `collections-data` directory of your editing r
 
 We need five pieces of information.
 
-1. 
+1.  A URN identifying the marker. These only need to be unique, so if you're editing all the hyphens on a given page, for example, it's enough to create identifiers in a form like PAGE_COUNT with a running count for each. (The example below records the first marker on page 225 verso of the Upsilon 1.1. as  `urn:cite2:hmt:e3markers.v1:225v_1`.)
+2. A "reading" of the marker.  For numeric markers, treat this as though you were editing the text in a document.  The example below records the marker as `<num>α</num>`.  If the marker is a dingbat, enter the URN for the dingbat instead. (You can use this [table of dingbats](https://github.com/homermultitext/hmt-authlists/blob/master/dingbatviewer.md) to find the right URN.)
+3. A URN for a region of an image illustrating the marker.
+4. The URN for the scholion this marker connects to.
+5.  A URN for the text that the marker is attached to. Use `@1 extended notation to provide the text contents that the hyphen unifies.
+
 
 
 ```
