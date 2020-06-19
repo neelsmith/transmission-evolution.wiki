@@ -7,9 +7,15 @@ Review discussion of data and features.
 
 ### Thursday, June 18
 
-### Wenesday, June 17
+Computing vertical difference in Homeric poetry
+
+### Wednesday, June 17
+
+
 
 ### Tuesday, June 16
+
+Homology and analogy in genetic analysis
 
 ### Monday, June 15
 
