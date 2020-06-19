@@ -45,6 +45,8 @@ Introduction of "Churik's Law"
 
 Computing vertical difference in Homeric poetry
 
+[nb](https://mybinder.org/v2/gh/neelsmith/summer2020nbs/master?filepath=nbs%2Fvertical-variation.ipynb)
+
 ### Wednesday, June 17
 
 Unicode.
