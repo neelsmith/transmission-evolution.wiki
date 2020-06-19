@@ -1,5 +1,8 @@
 ## Plenary group meetings
 
+
+---
+
 ### Friday, June 19
 
 We reviewed discussion over the past two weeks about data and how we develop higher-order *features* from data.
