@@ -25,11 +25,8 @@ We discussed analogies with analyzing textual data, and reviewed these classic t
 
 (Emphasized items are ones we will begin to explore in more detail on Monday.)
 
-As with the genetic analyses, each hierachical tier can be aligned with elements of the lower tier: our citable units are logical units guaranteed not to break lexical items ("words").
-
-- other...
-    - metrical
-    - syntactic
+As with the genetic analyses, each hierachical tier can be aligned with elements of the lower tier: our citable units are logical units guaranteed not to break lexical items ("words").  (We briefly compared the traditioanl use of canonical citation in Classics with other fields such as Biblical studies and law.)
+But we noted that we often want to develop features that do *not* align with citation units, such as syntactic units in the Homeric poems (enjambement).
 
 
 Analyzing manuscripts
