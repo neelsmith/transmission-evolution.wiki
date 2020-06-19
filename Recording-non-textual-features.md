@@ -5,9 +5,19 @@
 
 ### Hyphens ("slurs")
 
-Hyphens are marks that look like musical slurs.  Here's an example on the word Παναχαιῶν in *Iliad* 10.1.
+Hyphens are marks that look like musical slurs.  Here's an example on the word Παναχαιῶν in *Iliad* 10.1 to prevent you from interpreting it as two separate words:
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA126RN_0298.tif&RGN=0.4825,0.2141,0.1131,0.0173&wID=5000&CVT=JPEG)
+
+
+We record hyphens in the `collections-data` directory of your editing repository.
+
+We need three pieces of information:
+
+1. a URN identifying the hyphen.  These only need to be unique, so if you're editing all the hyphens in a given book, for example, it's enough to create identifiers in a form like `BOOK_COUNT` with a running count for each.  (Here, the first hyphen in book 10of the Venetus A, is `urn:cite:hmt:venAslur.10_1`
+2. a URN identifying the text where the hyphen occurs.  Use `@` extended notation to provide the text contents that the hyphen unifies. Here, the passage is `urn:cts:greekLit:tlg0012.tlg001.msA:10.1@Παναχαιῶν`
+3. a URN for a region of an image illustrating the hyphen
+
 
 ```
 #!ctsdata
