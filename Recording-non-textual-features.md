@@ -14,7 +14,7 @@ We record hyphens in the `collections-data` directory of your editing repository
 
 We need three pieces of information:
 
-1. a URN identifying the hyphen.  These only need to be unique, so if you're editing all the hyphens in a given book, for example, it's enough to create identifiers in a form like `BOOK_COUNT` with a running count for each.  (Here, the first hyphen in book 10of the Venetus A, is `urn:cite2:hmt:venAslur.v1:10_1`
+1. a URN identifying the hyphen.  These only need to be unique, so if you're editing all the hyphens in a given book, for example, it's enough to create identifiers in a form like `BOOK_COUNT` with a running count for each.  (The example below records the first hyphen in book 10 of the Venetus A as `urn:cite2:hmt:venAslur.v1:10_1`
 2. a URN identifying the text where the hyphen occurs.  Use `@` extended notation to provide the text contents that the hyphen unifies. Here, the passage is `urn:cts:greekLit:tlg0012.tlg001.msA:10.1@Παναχαιῶν`
 3. a URN for a region of an image illustrating the hyphen
 
