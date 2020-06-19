@@ -70,7 +70,9 @@ Luke and Sophia briefly presented short abstracts we had previously looked at ra
 
 ### Monday, June 15
 
-Validation and verification.
+We introduced the Homer Multitext project's distinctive program of validation and verification.
+
+*Validation* is an automated machine process (e.g., a spell checker that determines if a word occurs in a dictionary).  *Verification* is a computer-assisted human judgment.  It is more reliable than proof reading, which admirably fulfills the definition of madness as repeating the same act and expecting to get different results.
 
 
 ---
