@@ -50,7 +50,9 @@ We began with a technical examination of the Unicode standard for character enco
 
 The first problematic decision was the original choice to limit Unicode to 16-bit encodings (and thus to just over 65,000 possible characters).  Within just a few years, this limit had been reached, but not before 16 bits became a hard-code limit in many environments (such as Microsoft's operating systems, and the Java programming language). Today's Unicode standard incorporates more than 100,000 characters (with new emojis being proposed regularly), but to work with the full range of these *code points* in a programming language is always more complex than using the smaller set of the original Unicode or ASCII ranges.
 
-The second problem arises from the compromise of "canonical equivalence" in Unicode.  
+The second problem arises from the compromise of "canonical equivalence" in Unicode. Much of the motivation for this design decision was probably in direct conflict with the Unicode goal of avoiding encoding presentational appearance: in writing systems such as ancient Greek, or many modern European languages, Unicode defines a sequence of, say, a letter + an accent as equivalent to a separate, single code point representing the combination of letter + accent.  This is easier for high-quality typesetting, but again complicates our work in processing texts in Unicode.  
+
+Given these constraints, we looked at how you can incorporate external code libraries for specialized functions in Scala.
 
 
 
