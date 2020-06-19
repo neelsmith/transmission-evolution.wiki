@@ -16,10 +16,13 @@ Computationally, developing these features involves clustering a fundamental seq
 We discussed analogies with analyzing textual data, and reviewed these classic tiered features in natural language processing  (arenthese 
 
 - characters [~ digital codepoints]
-- (**classified tokens**)
-- (**lemmatized ["stemmed"] tokens**)
+- **classified tokens**
+- **lemmatized ["stemmed"] tokens**
 - canonically citable units
 
+(Emphasized items are ones we will begin to explore in more detail on Monday.)
+
+As with the genetic analyses, each hierachical tier can be aligned with elements of the lower tier: our citable units are logical units guaranteed not to break lexical items ("words").
 
 - other...
     - metrical
