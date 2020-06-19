@@ -2,18 +2,17 @@
 
 ### Friday, June 19
 
-Weview discussion of data and features.
+We reviewed discussion over the past two weeks about data and how we develop higher-order *features* from data.
 
-
-Genetic data
-
+In generalizing about genetic data, we noted that we have looked at a number of hierarchically successive tiers of feature extraction:
 
 - nucleotide characters
 - codons
 - amino acids
 - more...
 
-> Hierarchical organization of a single sequence of data
+
+Hierarchical organization of a single sequence of data
 
 (possibly in reference to external/non-linear structures)
 
