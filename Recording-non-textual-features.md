@@ -19,6 +19,8 @@ We need three pieces of information:
 3. a URN for a region of an image illustrating the hyphen
 
 
+The data file has two header lines, followed by rows of `#`-delimited data.  Here's the beginning of a file for book 10 of the Venetus A.
+
 ```
 #!ctsdata
 urn#text#imageroi
