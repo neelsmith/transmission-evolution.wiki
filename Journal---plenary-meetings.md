@@ -28,6 +28,14 @@ Analyzing texts
     - syntactic
 
 
+Analyzing manuscripts
+
+- physical pages group content
+- text<span style="color:green">s</span>
+- relations among texts
+- non-textual features
+
+
 Followed by discussion of design of Burney 86 manuscript and how to encode.
 
 Introduction of "Churik's Law"
