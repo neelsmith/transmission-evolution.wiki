@@ -57,24 +57,14 @@ We introduced the concepts of homology and analogy in genetic analysis.  Prof. O
 A contrasting comparison could look at the wings of beetles, flies, birds and bats.  They have similar function, but despite this functional similarity that are different structurally.  We interpret these as examples of independent evolution:  evolution leading to a similar solution to the function of flight.  This is *analogy*.
 
 
-When we want to think about character sequences in relation to structure and function, we may consider position of the sequence.  When we 
+When we want to think about character sequences in relation to structure and function, we may consider position of the sequence. In looking at genetic data for beetles, we can ask if the same genes make the same structure, and is the  structure in the same position in relation to other features
 
-Cf. structure and function
-Look at genes : do they make same structure?
-Location: is structure in same spot in relation to other freatures?
 
 An evolutionary tree is one way to distinguish between homology and analogy in evolution, but requires assumptions.  We will look more closely next week when we construct evolutionary trees.  We stressed the importance of being explicity about assumptions.
 
+We discussed alignment of genetic sequences and analogies with aligning different versions of texts.
 
-
-
-Aligbnment by homology: 
-HOmology statements
-HOmology statements for repeats
-
-Example of RNA gene (beetles, but also humna); due to insertions/deletions not same number of character states
-
-Alignments are homology statements
+Alignments are *homology statements*, interpretive statements that attempt to explain patterns in sequences of  genetic data.  We noted that due to insertions/deletions of genes, we may not always observe the same number of character states, and our alignment has to account for this.
 
 Luke and Sophia briefly presented short abstracts we had previously looked at raising questions they want to explore.
 
