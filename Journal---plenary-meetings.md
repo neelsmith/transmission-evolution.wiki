@@ -1,5 +1,21 @@
 ## Plenary group meetings
 
+### Friday, June 19
+
+Review discussion of data and features.
+
+
+### Thursday, June 18
+
+### Wenesday, June 17
+
+### Tuesday, June 16
+
+### Monday, June 15
+
+
+---
+
 
 ### Friday, June 12
 
