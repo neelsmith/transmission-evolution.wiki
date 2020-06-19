@@ -54,10 +54,10 @@ Working with specialized code libraries.
 
 We introduced the concepts of homology and analogy in genetic analysis.  Prof. Ober introduced a famous example from *On the Origin of Species* comparing the hand of a human, the flipper of a dolphin, and the wing of bat.  Each appendage has 5 digits, and the same basic bone structure.  Our principle of parsimony leads us to interpret this as evolution from a shared common ancestor (rather than proposing multiple parallel instances of evolution). This kind of "descent with modification" is what we mean by *homology*.  Prof. Ober noted that parsimony assumes changes in evolution are infrequent, but this makes them important when we observe them.
 
-2. Wing of bug, wing of fly:  evolved independently
-"Analogy"
+A contrasting comparison could look at the wings of beetles, flies, birds and bats.  They have similar function, but despite this functional similarity that are different structurally.  We interpret these as examples of independent evolution:  evolution leading to a similar solution to the function of flight.  This is *analogy*.
 
-(Can you know ancestor? ~~ colophon)
+
+
 
 Cf. structure and function
 Look at genes : do they make same structure?
