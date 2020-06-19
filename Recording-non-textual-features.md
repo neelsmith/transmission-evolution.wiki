@@ -39,7 +39,7 @@ We record the placement of markers in the *Iliad* text that link scholia to the 
 
 Here is an example of a numeric marker 
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_225v_226r.tif&RGN=0.3532,0.1847,0.01439,0.02257&wID=5000&CVT=JPEG)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_225v_226r.tif&RGN=0.3532,0.1847,0.01439,0.02257&wID=600&CVT=JPEG)
 
 ```
 #!ctsdata
