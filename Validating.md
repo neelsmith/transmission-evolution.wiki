@@ -18,7 +18,7 @@ First make sure Docker is running. Then `cd` into your `hmt` folder (which in tu
 
 - in Windows 10:
 
-    winpty docker run -ti --rm -v $(pwd):/work neelsmith/hmteditor:1.0.0
+    winpty docker run -ti --rm -v /$(pwd):/work neelsmith/hmteditor:1.0.0
 
 
 This will start the Docker container and put you in a bash shell in the Docker environment.
