@@ -1,3 +1,30 @@
+
+week of June 22-26:
+
+- prepare a 10-minute group presentation providing an overview of your work to date
+
+Content should include
+
+- an analysis of word frequencies in the scholia to the Venetus A 
+- an analysis of vertical variation between the Venetus B (as base text) and Venetus A, Burney 86 and the Upsilon 1.1
+
+
+Format:  
+
+- slides for the presentation should be formatted in markdown. (You may put this in a wiki for this repository or one of your own.) Optionally, you may choose to format the slides in a slide-show format (PDF, HTML, or other)
+- slides should link to Jupyter notebooks solving the word frequency and vertical variation problems
+
+Presentation:
+
+- rehearsal on Thursday at 3:00 eastern
+- presentation on Friday at 12:00 eastern
+
+
+
+
+---
+
+
 - for Friday, June 12: work through this Jupyter notebook testing whether the Gettysburg Address illustrates Zipf's Law [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/gettysburg/master?filepath=nbs%2Fzipf.ipynb)  
     - [ ] analysis teams: create a Jupyter notebook analyzing whether gene sequences for 50 species of beetles follow Zipf's Law.  Each team member should push one copy to their individual `summer2020notebooks` repository.  List all team members' names in the first text cell of the notebook.
     - [ ] Luke, Sophia:  short introduction to ideas for your analytical work.  (Could you also add a summary to a work journal for your analysis group?)
