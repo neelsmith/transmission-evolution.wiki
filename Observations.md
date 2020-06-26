@@ -11,6 +11,11 @@ Double slash thing: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.7290,0
 Here is a crossed fishtail, because I was not hallucinating. urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.8407,0.6548,0.03199,0.01460
 
 *****
+
+250 v:
+What is this??? This entire scholia is short, but written bizarrely. urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.3793,0.7971,0.03099,0.02393
+
+****
 This strange δ(possibly?) appears at least twice in the outer margins.(http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f186v@0.02150,0.4472,0.08998,0.06027) (http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f195v@0.1104,0.7094,0.05078,0.03947)
 
 
