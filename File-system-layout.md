@@ -13,7 +13,7 @@ In your host operating system, you start the docker container in `hmt` (colored 
 In the docker container, you'll start out in the root of the file system (or `/`, colored light brown in the illustration below). To start up a validation script in your editor's repository, you'll need to `cd` first into `work` (which includes all the contents of `hmt` in your host OS), and then `cd` into your editing repository.
 
 
-In your editing repository, the only folders you need to edit in are highlighted in green below.
+The root of your editing repository is highlighted in blue. The only folders with files you need to edit are highlighted in green. The `scripts` folder (folder) contains the validation script you will run to validate your editing.  The `validation` folder (purple) is where you will find validation reports saved for you to evaluate.
 
 
 
