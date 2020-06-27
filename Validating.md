@@ -8,6 +8,8 @@ Organize your workspace like this:
 - clone your editing repository
 
 
+Here's a [comparison of where you'll find files in your host OS and Docker container](https://github.com/neelsmith/transmission-evolution/wiki/File-system-layout).
+
 ## Starting the Docker container
 
 First make sure Docker is running. Then `cd` into your `hmt` folder (which in turn contains your editing repository), and start the container:
