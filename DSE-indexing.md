@@ -10,5 +10,8 @@ We can express that idea with three URNs:  a CTS URN identifying the text passag
 
 We record these triples in delimited-text files.  Here's an example of what a single DSE record looks like:
 
-
+```
+passage#imageroi#surface
+urn:cts:greekLit:tlg0012.tlg001.e3:23.1#urn:cite2:hmt:e3bifolio.v1:E3_293v_294r@0.4863,0.4409,0.2771,0.05960#urn:cite2:hmt:e3.v1:294r
+```
 ## Validating and verifying
