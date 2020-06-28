@@ -8,7 +8,9 @@ We can express that idea with three URNs:  a CTS URN identifying the text passag
 
 ## Recording DSE relations
 
-We record these triples in delimited-text files.  Here's an example of what a single DSE record looks like:
+We record these triples in delimited-text files.  Each row represents one passage of text. Columns, separated by the `#` character, record the text passage, an image URN copied from the [Homer Multitext project Image Citation Tool](http://www.homermultitext.org/ict2/), and a URN for the page.
+
+Here's an example of what a single DSE record looks like:
 
 ```
 passage#imageroi#surface
