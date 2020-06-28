@@ -18,7 +18,9 @@ urn:cts:greekLit:tlg0012.tlg001.e3:23.1#urn:cite2:hmt:e3bifolio.v1:E3_293v_294r@
 ```
 ## Validating and verifying
 
-Validation reports list how many DSE records were composed of syntactically correct citations to valid data in your repository.  The following example illustrates what an error report looks like when there is no corresponding text passage for a DSE record:
+Validation reports list how many DSE records were composed of syntactically correct citations to valid data in your repository.  If we have only the single line given above in our DSE index and no corresponding text passage, the error report looks like this:
+
+---
 
 ![failed dse](https://neelsmith.github.io/transmission-evolution/imgs/dse-failed-validation.png)
 
