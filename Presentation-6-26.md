@@ -1,1 +1,0 @@
-WIP for alumni presentation on vertical differences, Friday 6/26
