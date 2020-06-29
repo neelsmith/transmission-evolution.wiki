@@ -20,5 +20,4 @@
 | urn:cite2:hmt:vbimg.2017a:VB317RN_0761 | urn:cite2:hmt:vbimg.2017a:VB318VN_0418 | ACS |
 | urn:cite2:hmt:vbimg.2017a:VB318RN_0762 | urn:cite2:hmt:vbimg.2017a:VB319VN_0419 | ACS |
 | urn:cite2:hmt:vbimg.2017a:VB319RN_0763 | urn:cite2:hmt:vbimg.2017a:VB320VN_0420 | ACS |
-| urn:cite2:hmt:vbimg.2017a:VB320RN_0764 |  urn:cite2:hmt:vbimg.2017a:VB321RN_0765|  |
-| urn:cite2:hmt:vbimg.2017a:VB321VN_0421 | urn:cite2:hmt:vbimg.2017a:VB322RN_0766 | |
+
