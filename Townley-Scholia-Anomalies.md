@@ -1,4 +1,4 @@
- [Thing](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.1209,0.6822,0.08338,0.02920&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.5228,0.8058,0.02085,0.03082&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.5015,0.6934,0.1461,0.04153)
+ [This scholion is not in the intermarginal section, but also isn't in the main section](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.1209,0.6822,0.08338,0.02920&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.5228,0.8058,0.02085,0.03082&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f251r@0.5015,0.6934,0.1461,0.04153)
 
 
 [Second Thing](http://www.homermultitext.org/ict2/?urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f254r@0.5399,0.5195,0.1024,0.04202&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f254r@0.3323,0.3511,0.1226,0.03358&urn=urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f254r@0.5602,0.1029,0.3325,0.05240)
