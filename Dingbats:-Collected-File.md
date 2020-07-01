@@ -1,10 +1,12 @@
+asterisk = submitted as an issue
+
 250r 
 
-Dinosaur on a Unicycle: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5853,0.2594,0.05965,0.02450 
+*Dinosaur on a Unicycle: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5853,0.2594,0.05965,0.02450  
 
-Sideways Ladder: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5851,0.2987,0.07781,0.03342
+*Sideways Ladder: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5851,0.2987,0.07781,0.03342
 
-Curvey Unequal Sign: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6037,0.3272,0.04355,0.02125
+*Curvy Unequal Sign: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6037,0.3272,0.04355,0.02125
 
 Circle Arrow Facing Left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5994,0.3567,0.04974,0.02807 
 
