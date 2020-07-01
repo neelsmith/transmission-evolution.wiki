@@ -8,27 +8,27 @@ asterisk = submitted as an issue
 
 *Curvy Unequal Sign: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6037,0.3272,0.04355,0.02125
 
-Circle Arrow Facing Left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5994,0.3567,0.04974,0.02807 
+*Circle Arrow Facing Left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5994,0.3567,0.04974,0.02807 
 
-Cherry Pointing Left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6215,0.4577,0.03406,0.02498
+*Cherry Pointing Left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6215,0.4577,0.03406,0.02498
 
-Grape Vine: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5740,0.4823,0.07245,0.03407
+*Grape Vine: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.5740,0.4823,0.07245,0.03407
 
-Psi Pointing Right: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6140,0.5178,0.04355,0.02547
+*Psi Pointing Right: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6140,0.5178,0.04355,0.02547
 
-Tilda: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6099,0.6140,0.03798,0.03228
+*Tilda: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6099,0.6140,0.03798,0.03228
 
-Cherry Pointing Right: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6105,0.6587,0.04788,0.03537
+*Cherry Pointing Right: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.6105,0.6587,0.04788,0.03537
 
-Kebab Skewer: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.04149,0.7437,0.05263,0.02498
+*Kebab Skewer: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.04149,0.7437,0.05263,0.02498
 
-Left Arrow With Two Dashes: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.03777,0.7823,0.03013,0.02077 
+*Left Arrow With Two Dashes: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.03777,0.7823,0.03013,0.02077 
 
-Tau With Flourish: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.06068,0.8091,0.03096,0.01995
+*Tau With Flourish: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.06068,0.8091,0.03096,0.01995
 
-Earring Hook: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.4076,0.8204,0.04479,0.02515
+*Earring Hook: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.4076,0.8204,0.04479,0.02515
 
-X in Circle: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.04293,0.8373,0.03653,0.02693 
+*X in Circle: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250r@0.04293,0.8373,0.03653,0.02693 
 
 250v
 
