@@ -32,49 +32,51 @@ asterisk = submitted as an issue
 
 250v
 
-upside down ankh : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1109,0.04835,0.02783,0.02704 
+*upside down ankh : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1109,0.04835,0.02783,0.02704 
 
-curvy river:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1151,0.06802,0.03289,0.02082
+*curvy river:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1151,0.06802,0.03289,0.02082
 
-rho: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295 
+*rho: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295 
 
-dramatic tau: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295 
+*dramatic tau: (incorrect urn) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295 
 
-hairpin:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295
+*hairpin:  (incorrect urn) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1117,0.1200,0.02572,0.02295
 
-railroad crossing : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.09066,0.2867,0.02762,0.01967 
+*railroad crossing : (already issued, called target) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.09066,0.2867,0.02762,0.01967 
 
-hobbit hole : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.09066,0.4419,0.03331,0.02950
+*hobbit hole : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.09066,0.4419,0.03331,0.02950
 
-ribbed stick: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.07000,0.4814,0.07063,0.01967 
+*ribbed stick: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.07000,0.4814,0.07063,0.01967 
 
 cyclops smiley: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.09994,0.6679,0.02846,0.02541
  
-arrow:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.6011,0.8110,0.06114,0.01426
+*arrow:  (fish skeleton) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.6011,0.8110,0.06114,0.01426
 
-theta: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1056,0.8104,0.02488,0.01803 
+*theta: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.1056,0.8104,0.02488,0.01803 
 
-preschool safety rope: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.08623,0.8423,0.05355,0.02508 
+*preschool safety rope: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.08623,0.8423,0.05355,0.02508 
 
-nose piercing:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.6300,0.8240,0.03057,0.01819
- 
-dot grid: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.5391,0.8453,0.03226,0.01688 
+*nose piercing:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.6300,0.8240,0.03057,0.01819
 
-train tracks:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.4708,0.8600,0.07084,0.01901 
+*psi pointing left: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.6743,0.8353,0.04153,0.02000 
 
-y sign : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7955,0.2773,0.04659,0.02016
+*dot grid: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.5391,0.8453,0.03226,0.01688 
 
-dinosaur: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7693,0.3544,0.06873,0.01967 
+*curvy train tracks:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.4708,0.8600,0.07084,0.01901 
 
-train tracks:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7932,0.4886,0.05313,0.01869
+*y sign : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7955,0.2773,0.04659,0.02016
 
-y sign 2: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7932,0.4886,0.05313,0.01869 
+*dinosaur: urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7693,0.3544,0.06873,0.01967 
 
-wishbone : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7871,0.6068,0.05650,0.02590
+*straight train tracks:  urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7932,0.4886,0.05313,0.01869
 
-Picasso face : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7883,0.6597,0.06178,0.02918 
+*y sign 2: (not issued, see y sign) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7932,0.4886,0.05313,0.01869 
 
-frowney sperm : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7790,0.6920,0.06325,0.02819
+*wishbone : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7871,0.6068,0.05650,0.02590
+
+*Picasso face : urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7883,0.6597,0.06178,0.02918 
+
+*frowney sperm : (renamed frown face with tongue) urn:cite2:citebl:burney86imgs.v1:burney_ms_86_f250v@0.7790,0.6920,0.06325,0.02819
 
 251r
 
