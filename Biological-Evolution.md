@@ -10,4 +10,4 @@
 
 ## Data sets
 [Beetle DNA data matrix](https://github.com/neelsmith/transmission-evolution/blob/master/data/CaveTrechineCOI.nex)
-## Resources
+[Nexus Files and Data matrices](https://github.com/neelsmith/transmission-evolution/wiki/Nexus-Files-and-Data-matrices)
