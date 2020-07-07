@@ -8,4 +8,4 @@
 
 [Line 9.9 edit distance matrix](https://github.com/KarenAOber/phylogenetics/blob/master/illiaddist9.9.nex)
 
-### [Line9.428 edit distance matrix](https://github.com/KarenAOber/phylogenetics/blob/master/illiaddist9.428.nex)
+[Line9.428 edit distance matrix](https://github.com/KarenAOber/phylogenetics/blob/master/illiaddist9.428.nex)
