@@ -2,6 +2,7 @@
 ### Mesquite: [ Mesquite website](https://www.mesquiteproject.org/)
 ### MrBayes: [MrBayes website](http://nbisweden.github.io/MrBayes/index.html)
 ### PhylML: [PhyML](https://github.com/stephaneguindon/phyml)
+### PAUP*: [PAUP](http://paup.phylosolutions.com/)
 
 ## Examples and Practice
 ### [Caminalcule exercise](https://github.com/neelsmith/transmission-evolution/blob/master/Phylogenyexercise.doc)
