@@ -1,0 +1,11 @@
+* Zenodotus, Aristarchus, etc.
+* Alexandria/Samothrace - might be talking about something in the text, but also might be talking about the Aristarchean tradition
+* Aristophanes of Byzantium, teacher of Aristarchus
+* Crates, a Pergamene grammarian who often opposed Aristarchus 
+* "Aristarchus' original work did not endure for very long. Within a few generations after his death, his successors at Alexandria were desperately trying to reconstruct and preserve his work." - No idea what to do with this information, but it's interesting.
+* Aristonicus and Didymus - two scholars who tried to preserve the Aristarchean tradition - we definitely tagged their names earlier this summer
+* Herodian and Nicanor join Aristonicus and Didymus in the "Commentary of the Four Men" (Viermännerkommentar) compiled in the 5th/6th centuries, so they'd probably be worth looking into too. We've definitely tagged both of them.
+* Subscript in the Ven A - "The [work entitled] Critical Signs by Aristonicus and the [work] On the Aristarchean Recension by Didymus are here added; there are also some [excerpts] from the [work entitled] Iliadic Prosody by Herodian and [from] On Homeric Punctuation by Nicanor." - THESE WORKS. Specifically the one by Nicanor (not for any real reason, just because it sounds fascinating), but THESE WORKS. Finding them in the Townley/Twins would certainly strengthen our perceived connection between them and the Venetus A.
+* Eustathius of Thessaloniki, whose Homeric commentary contains fragments (paraphrased??) of Aristarchus
+* Porphyry (3rd c), _Homeric Questions_
+* Apparently I should be on the lookout for "exegetical scholia" in the Townley. One day, I will commit the definition of that word to memory.
