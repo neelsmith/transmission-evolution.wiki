@@ -12,12 +12,12 @@ Sophia:
 * Apparently I should be on the lookout for "exegetical scholia" in the Townley. One day, I will commit the definition of that word to memory.
 
 Luke 
-*ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
-*Hesiod, Apollodorus, maybe Pindar (authors who deal heavily with myth) 
-*τίκτω and τεκνόω (words for begetting and bearing children, I imagine that will be a major focus when talking about myth) 
-*πατήρ, ματήρ, θυγάτηρ, υἱός, etc. (how characters are related to one another) 
-*Achilles, Hector, Ajax, Diomedes, Odysseus etc. (identify major heroes in the text and see what the scholia say about them) 
-*Names of the gods (gods such as Zeus and Poseidon may be particularly fascinating since so many characters are descended from them) 
-*General words associated with the gods, i.e. Olympus, oaths, nectar 
-*Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
+* ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
+* Hesiod, Apollodorus, maybe Pindar (authors who deal heavily with myth) 
+* τίκτω and τεκνόω (words for begetting and bearing children, I imagine that will be a major focus when talking about myth) 
+* πατήρ, ματήρ, θυγάτηρ, υἱός, etc. (how characters are related to one another) 
+* Achilles, Hector, Ajax, Diomedes, Odysseus etc. (identify major heroes in the text and see what the scholia say about them, could be fun for general characterization and what adjectives and verbs appear with them) 
+* Names of the gods (gods such as Zeus and Poseidon may be particularly fascinating since so many characters are descended from them) 
+* General words associated with the gods, i.e. Olympus, oaths, nectar 
+* Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
 
