@@ -17,7 +17,7 @@ Luke
 * τίκτω and τεκνόω (words for begetting and bearing children, I imagine that will be a major focus when talking about myth) 
 * πατήρ, ματήρ, θυγάτηρ, υἱός, etc. (how characters are related to one another) 
 * Achilles, Hector, Ajax, Diomedes, Odysseus etc. (identify major heroes in the text and see what the scholia say about them, could be fun for general characterization and what adjectives and verbs appear with them) 
-* Names of the gods (gods such as Zeus and Poseidon may be particularly fascinating since so many characters are descended from them) 
+* Names of the gods (for the same reasons as the heroes, but gods such as Zeus and Poseidon may be particularly fascinating for scholia describing backstories since so many characters are descended from them) 
 * General words associated with the gods, i.e. Olympus, oaths, nectar 
 * Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
 
