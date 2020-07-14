@@ -22,6 +22,6 @@ Luke:
 * General words associated with the gods, i.e. Olympus, oaths, nectar 
 * Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
 * Porphyry (his Homeric Questions might include characterizations of various figures) 
-* Maybe the names of monsters (not a main focus of the Iliad though I know the Chimaera's story comes up so maybe it's worth looking at the stranger aspects of myth) 
+* Maybe the names of monsters and other mythical creatures (not a main focus of the Iliad though I know the Chimaera's story comes up so maybe it's worth looking at the stranger aspects of myth) 
  
 
