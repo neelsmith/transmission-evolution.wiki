@@ -20,4 +20,6 @@ Luke:
 * Names of the gods (for the same reasons as the heroes, but gods such as Zeus and Poseidon may be particularly fascinating for scholia describing backstories since so many characters are descended from them) 
 * General words associated with the gods, i.e. Olympus, oaths, nectar 
 * Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
+* Porphyry (his Homeric Questions might include characterizations of various figures) 
+ 
 
