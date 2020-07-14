@@ -10,7 +10,7 @@ Sophia:
 * Eustathius of Thessaloniki, whose Homeric commentary contains fragments (paraphrased??) of Aristarchus (he isn't tagged so maybe he doesn't show up, but maybe he'll appear in future scholia)
 * Porphyry (77), writer of _Homeric Questions_ 
 * Apparently I should be on the lookout for "exegetical scholia" in the Townley. One day, I will commit the definition of that word to memory.
-*οτι, παρα, κατα - "because" and "according to" will probably denote textual criticism.
+* οτι, παρα, κατα - "because" and "according to" will probably denote textual criticism.
 
 Luke:
 * ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
