@@ -13,6 +13,7 @@ Sophia:
 
 Luke:
 * ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
+* Demetrius of Scepsis, Asclepiades, Theopompus, Hellanicus, Eratosthenes, Lycophron, Rhianus, Pherecydes, and Philostephanus (authors that Dindorf associates with ἱστορέω) 
 * μῦθος (Not sure if the scholia use it to identify what we would now call myths but would still be fun to check)  
 * Hesiod, Apollodorus, maybe Pindar (authors who deal heavily with myth) 
 * τίκτω and τεκνόω (words for begetting and bearing children, I imagine that will be a major focus when talking about myths and backstories) 
