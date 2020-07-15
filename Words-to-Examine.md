@@ -11,6 +11,7 @@ Sophia:
 * Porphyry (77), writer of _Homeric Questions_ 
 * Apparently I should be on the lookout for "exegetical scholia" in the Townley. One day, I will commit the definition of that word to memory.
 * οτι, παρα, κατα - "because" and "according to" will probably denote textual criticism.
+* λεγει, γραφει for obvious reasons
 
 Luke:
 * ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
