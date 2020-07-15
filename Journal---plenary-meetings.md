@@ -1,6 +1,9 @@
 ## Plenary group meetings
 
 
+
+July 9: presentation to HMT Summer Experience group.
+
 ---
 
 ### Friday, June 19
