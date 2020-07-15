@@ -1,3 +1,5 @@
+Friday, July 17:  documented evaluation of three parameters used to topic model scholia.
+
 
 week of June 22-26:
 
