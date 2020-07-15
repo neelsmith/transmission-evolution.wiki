@@ -1,9 +1,103 @@
 ## Plenary group meetings
 
 
+
+### Wednesday, July 15
+
+Reviewed initial work optimizing values of parameters for topic modelling of *scholia*.  Set goal of Friday for writing up determination of initial values for stop word list, number of iterations and value of `k`, the number of topics to find.
+
+
+### Monday, July 13
+
+Met briefly to evaluate progress and revise short-term goals.  East-coast editing team will focus on filling in lacunae in edition of *Iliad* 10 in the HMT archive;  West-coast team will continue work on *Iliad* 23.  We will concentrate for the rest of July on expanding coverage as widely as possible in the Twins:  since these manuscripts differ most from the multiple documents in the Venetus A, this will givest the broadest range of material to topic model in order to trace the transmission of scholiastic material in different manuscripts.
+
+Noted light modification to standards for character encoding to include newly defined punctuation ("double grave" or "second grave accent") recognized in Venetus B and Upsilon 1.1.
+
+
 ---
 
-July 9: presentation to HMT Summer Experience group.
+
+### Thursday, July 9
+
+Entire team presented summer work to ca. 20 international participants in  HMT Summer Experience.
+
+
+### Monday, July 6
+
+We met as a plenary group to generate evolutionary (bifurcating) trees from aligned results of analyzing horizontal variation in four versions of *Iliad* 9.
+
+
+---
+
+### Thursday, July 2
+
+
+We met as a plenary group to review the traditional concept of "horizontal variation" in oral poetry, and discussed different possible metrics for computationally assessing horizontal variation in a systematic way. We looked in some detail at the Levensthein metric for edit distance and how that could be used to measure horizontal variation.  We plan to proceed first with edit distance at the character level for four versions of *Iliad*, book 9, available from the Homer Multitext project.  Subsequently, we hope to use edit distance as a similarity measure on tokens, and compute a measure of horizontal variation on individual tokens ("words") rather than characters.  We deferred considering whether n-gram metrics would be appropriate or helpful.
+
+We then set aside time our mid-summer evaluation.  Professors Ober and Smith submitted a written report on this discussion, and will follow it up with further individual meetings with each of the five RAs.
+
+---
+
+### Weeks of June 29-July 3 and July 6-10
+
+During these two weeks, we will not have plenary meetings at noon, eastern. Instead, editing small-groups will work independently for 20 hours, while helping lead the Homer Multitext project's 2020 Online Summer Experience every day from noon to ca. 1:30 eastern time.
+
+These notes, therefore, will only annotate plenary meetings we held in the later afternoon, and will summarize the work of editing teams.
+
+
+---
+
+
+### Friday
+
+We looked at more advanced applications of maximum likelihood methods, including how they can be used to model chronological development.  We made concrete plans for applying stemmatic algorithms to textual data next week.  Meanwhile, we noted that editorial teams continue to develop new material, and by setting up our analyses carefully now, we can easily update our input data, and regenerate our analyses.
+
+Next week, we will not meet as a plenary group at noon eastern.  See following note.
+
+
+### Thursday
+
+Prof. Ober introduced the maximum likelihood method for reconstructing biological trees. Maximum likelihood selects the hypothesis which makes the observed data most likely:  it is not necessarily the historically true evolutionary tree.
+
+
+The first step is to define a model.  We define a process of change, a reconstructed tree, find the branch lengths whith yield highest probably of generating observed data.
+
+Likelihood is a conditional probability `P(D|M)` (the probability of observed data `D` given a model `M`).
+
+
+We looked at simple probability examples with coin tosses.  If we observe in 100 tosses 21 heads and 79 tails, what is the likelihood of a model that the coin is a fair coin?  What is the likelihood of an alternate model?
+
+If we look at a sequence of genetic characters, the probablity of a sequence is the product of their individual probabilities.
+
+We can take the individual character's probability from their observed frequency.  The probability of a character `G` is 0.1;  and of `A`, 0.4.
+These are called parameter values.
+
+
+    πg = 0.1
+    πa = 0.4
+
+We can consider this a model.
+
+Since the probability of the sequence `GA` is the product of these probabilities:
+
+Likelihood = Prob(D|M) = 0.1 * 0.4 = 0.04
+
+
+We then worked through example of how to rate an entire data matrix in terms of nucleotide frequencies.
+
+
+
+
+
+### Wednesday, June 24
+
+All five RAs presented a progress report to two visiting alumni of the Weiss Summer Research program (Stephanie Lindeborg and Brian Clark).
+
+
+
+### Tuesday, June 23
+
+Prof. Ober introduced the parsimony method for reconstructing biological trees. We discussed similarites between principles of parsimony in biological taxonomy and tradition stemmatic textual critical editing.
 
 ---
 
@@ -20,7 +114,7 @@ In generalizing about genetic data, we noted that we have looked at a number of 
 
 Computationally, developing these features involves clustering a fundamental sequence of data (nucleotide characters) at different hierarching levels (although we have also seen how appeal to external information can introduce non-linear or non-hierarchical structures).  But broadly speaking, many of the higher-order features can be directly aligned with underlying nucleotide character sequences.
 
-We discussed analogies with analyzing textual data, and reviewed these classic tiered features in natural language processing  (arenthese 
+We discussed analogies with analyzing textual data, and reviewed these classic tiered features in natural language processing  (arenthese
 
 - characters [~ digital codepoints]
 - **classified tokens**
@@ -50,7 +144,7 @@ In the course of this, we learned how to apply some crucial external code librar
 
 ### Wednesday, June 17
 
-We began with a technical examination of the Unicode standard for character encoding.  We noted the limits of ASCII, and the clear principles of the original Unicode project not only to define every character used in every known writing system, but to identify and encode them semantically, rather than by the varying form of glyphs used to represent a character.  We saw how major compromises in the name of practicality have introduced problems for digital text processing that we need to take account of. 
+We began with a technical examination of the Unicode standard for character encoding.  We noted the limits of ASCII, and the clear principles of the original Unicode project not only to define every character used in every known writing system, but to identify and encode them semantically, rather than by the varying form of glyphs used to represent a character.  We saw how major compromises in the name of practicality have introduced problems for digital text processing that we need to take account of.
 
 The first problematic decision was the original choice to limit Unicode to 16-bit encodings (and thus to just over 65,000 possible characters).  Within just a few years, this limit had been reached, but not before 16 bits became a hard-code limit in many environments (such as Microsoft's operating systems, and the Java programming language). Today's Unicode standard incorporates more than 100,000 characters (with new emojis being proposed regularly), but to work with the full range of these *code points* in a programming language is always more complex than using the smaller set of the original Unicode or ASCII ranges.
 
@@ -59,7 +153,7 @@ The second problem arises from the compromise of "canonical equivalence" in Unic
 Given these constraints, we looked at how you can incorporate external code libraries for specialized functions in Scala.  To summarize some key points:
 
 - *repositories* are sources for automated identification and downloading of packages
-- *packages* are pre-compiled binaries 
+- *packages* are pre-compiled binaries
 - Scala uses the `import` keyword to make the classes of a particular package available to your code
 
 Repositories have to be configured so your environment can find them.  Jupyter notebooks (using the almond kernel) use a different syntax than `sbt`.  We compared equivalent statements to configure a repository in each.
@@ -201,13 +295,13 @@ We were saddened to learn that Prof. Ober does not know why the beetle species `
 In discussing Zipf's Law, we noted the following points:
 
 - in relation to language, Zipf's Law is a corpus-linguistic rule.  We should *not* equate any particular corpus with a *language*.
-- when we study historical language like Latin and classical Greek, we are studying what Chomskian linguistics refers to as *performance*.  We cannot study what Chomsky calls *linguistic competence*, which is the judgment of a native speaker. 
+- when we study historical language like Latin and classical Greek, we are studying what Chomskian linguistics refers to as *performance*.  We cannot study what Chomsky calls *linguistic competence*, which is the judgment of a native speaker.
 - all historical language study is therefore a corpus-linguistic study.  Notions like "Greek" and "Latin" are only meaningful in relation to particular corpora (even if the corpus happens to be "all the Greek known to exist")
 - different corpora composed in the same language will have different word frequencies.  If they are large enough, they will obey Zipf's Law, but the specific frequencies of specific terms will vary from corpus to corpus.
 - (Optionally, feel free to "attend" Prof. Smith's talk on this topic at this summer's virtual CANE conference.)
 
 
-How large does a corpus need to be to show Zipf's distribution?  We looked at the frequency of words in Bancroft's text of the Gettysburg Address (only 272 words).  It approximates a flattened Zipfian pattern, but the most frequent terms only partially overlap the most frequent terms in large corpora of English.  We discussed what the terms suggest about 
+How large does a corpus need to be to show Zipf's distribution?  We looked at the frequency of words in Bancroft's text of the Gettysburg Address (only 272 words).  It approximates a flattened Zipfian pattern, but the most frequent terms only partially overlap the most frequent terms in large corpora of English.  We discussed what the terms suggest about
 
 - syntax/style:  *that* is the most frequent term.  Lincoln's syntax in the Gettysburg is far more frequently subordinated than an average text in English.
 - content: *we* is the third most frequent term.  Lincoln emphasizes the community of actors in the nominative case.
@@ -274,4 +368,3 @@ Follow up and further links:
 - initial small groups for editing: Luke and Augusta will work on Upsilon 1.1 and Venetus B; Anne-Catherine, Natalie and Sophia will work on Burney 86 and Venetus A
 - initial small groups for analysis: Luke and Sophia; Natalie, Augusta and Anne-Catherine
 - reviewed prior publications of *scholia* by Erbse and Dindorf/Maas
-
