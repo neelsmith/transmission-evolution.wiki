@@ -22,7 +22,7 @@ Luke:
 * Achilles, Hector, Ajax, Diomedes, Odysseus etc. (identify major heroes in the text and see what the scholia say about them, could be fun for general characterization and what adjectives and verbs appear with them) 
 * Names of the gods (for the same reasons as the heroes, but gods such as Zeus and Poseidon may be particularly fascinating for scholia describing backstories since so many characters are descended from them) 
 * General words associated with the gods, i.e. Olympus, oaths, nectar 
-* Non Homeric heroes mentioned in the Iliad (Heracles, Bellerophon, Theseus etc.)
+* Heroes not involved in the Trojan War mentioned in the Iliad (Heracles, Bellerophon, Theseus etc.)
 * Zenodotus and Aristarchus (some scholia explain why characters behave a certain way and may credit these editors) 
 * Porphyry (his Homeric Questions might include characterizations of various figures) 
 * Maybe the names of monsters and other mythical creatures (not a main focus of the Iliad though I know the Chimaera's story comes up so maybe it's worth looking at the stranger aspects of myth) 
