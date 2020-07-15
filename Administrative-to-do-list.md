@@ -8,7 +8,7 @@
 
 ## Late June
 
-- [ ] mid-summer conversation
+- [x] mid-summer conversation
 
 
 ## Late July 
