@@ -7,3 +7,6 @@ After updating the number of terms, and finding only a few differences, with a n
  We realized that we want more iterations and a number of topics. Right now we have ten topics, but it seems like 6 or 7 would be closer. Our analysis will be improved once we work more on the stopword list.
 We ran then 50 iterations for ten topics and repeated the 50 iterations through 9-6 topics.
 100 iterations proved to be too many, as the computer processing was inordinately slow.
+Preliminary conclusions:
+We want more than 50 but less than 100 iterations. 
+Around 6 topics seems optimal.
