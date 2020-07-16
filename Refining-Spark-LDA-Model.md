@@ -10,3 +10,7 @@ We ran then 50 iterations for ten topics and repeated the 50 iterations through 
 Preliminary conclusions:
 We want more than 50 but less than 100 iterations. 
 Around 6 topics seems optimal.
+
+Working Stop Words List: 
+"de", "kai", "to", "thn", "gar", "twn", "h", "tou", "ws", "o", "ths", "ton", "dia", "mh", "ou", "pros", "eis", "men", "oi", "ouk", "en", "tous", "epi", "ta", "tw|", "tois", "auton", "ei", "nun", "peri", "hn", "oun", "autw|", "autou", "alla", "tas", "all'", "esti", "estin", "te", "th|", "touto", "tauta", "apo", "ek", "meta", "ti", "ec", "anti", "oude", "tines", "epei", "d'", "outws", "outw", "oux", "ke", "an", "ina", "ai", "ot", "out'", "upo", "auton", "mentoi", "tis", "pro", "ti", "ge", "t'", "to", "htoi", "tais", "osson", "oson", "ep'", "autw", "einai", "autar", "eite", "eisin", "toutwn", "authn", "auto", "allw", "allois", "autos", "he", "si", "th", "all", "min", "moi", "ote", "oud", "tw"
+*Lemmatizing the article, elided particles/conjunctions, forms of to be + participles of to be, and pronouns/αυτος would be helpful*
