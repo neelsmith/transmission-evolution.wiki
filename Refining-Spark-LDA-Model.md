@@ -1,6 +1,6 @@
 7/16/20 Project Notes
 
-The original Spark LDA Notebook created a topic model of the corpus of the Ventus A scholia. We wanted to refine this model to get a morea ccurate sense of the topic clusters inside the Venetus A. To accomplish this, we first prepared our data, working collaboratively to create a giant spreadsheet of topics.
+The original Spark LDA Notebook [Overview](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb): [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/neelsmith/scala-intro-ipynb/master?filepath=collections.ipynb) created a topic model of the corpus of the Ventus A scholia. We wanted to refine this model to get a morea ccurate sense of the topic clusters inside the Venetus A. To accomplish this, we first prepared our data, working collaboratively to create a giant spreadsheet of topics.
 Then, to create a more refined model, we focused on adjusting three individual parameters: Stopwords(done by Augusta), Number of Terms(done by Natalie), and Iterations(done by Anne-Catherine).
 After updating the number of terms, and finding only a few differences, with a notable Apollo-Poseidon-Wall cluster, we decided to try a fewer number of iterations and refine our stopword list.
 After more tests, we realized that we want more iterations and a smaller number of topics. Right now we have ten topics, but it seems like six or seven would be more accurate. Aditionally, our analysis will be improved once we work more on the stopword list.
