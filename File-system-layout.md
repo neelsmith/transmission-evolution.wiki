@@ -1,1 +1,3 @@
-Information moved to HMT project documentation.  See <https://homermultitext.github.io/documentation/editors/file-layout/>.
+Information moved to HMT project documentation.  
+
+Now see <https://homermultitext.github.io/documentation/editors/file-layout/>.
