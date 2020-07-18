@@ -1,6 +1,18 @@
 ## Plenary group meetings
 
 
+During the week of July 20-24, all RAs will meet individually with Profs. Ober and Smith.
+
+---
+
+### Friday, July 17
+
+Reviewed optimized values of topic model parameters, and outline plans for refining models next week.
+
+- use a value of 6-8 for `k`, but experiment once next week with insanely high value to see if that teases out any subtopics
+- for regular experimentation use a value of 50 for iterations.  At the end of July, we will do at least one run with twice that number of iterations
+
+
 
 ### Wednesday, July 15
 
