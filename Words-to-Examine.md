@@ -12,6 +12,11 @@ Sophia:
 * Apparently I should be on the lookout for "exegetical scholia" in the Townley. One day, I will commit the definition of that word to memory.
 * οτι, παρα, κατα - "because" and "according to" will probably denote textual criticism.
 * λεγει, γραφει for obvious reasons
+* "λεγεται παρ ____" - will show the recognised differentiation between the poet's voice and the characters' voices.
+* αποστροφη - to turn away, used in more varied contexts than its modern counterpart
+* δραματικως vs αφηγηματικως - dramatic vs narrative; there's a difference, but what it is is debated
+* παραλειψις - when the narrator omits something from the narrative and then goes back to it later. According to Nunlist, this occurs often in Homeric works; the common literary term for this is κατα το σιωπωμενον (in silence, tactily).
+* ειδςλοποιηθεισα - personification, but as a "silent supernumerary"; not sure if it will even show up in our scholia, but given that we often ask ourselves "is this a god or a concept" we might as well check
 
 Luke:
 * ἱστορέω and ἱστορία (see which scholia discuss characters' backstories) 
